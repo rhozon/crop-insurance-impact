@@ -1,0 +1,222 @@
+{
+  "n_obs": 32228,
+  "n_units": 1900,
+  "next_area": [
+    {
+      "term": "drought",
+      "est": -0.01367232,
+      "se": 0.00991254,
+      "p": 0.16796633
+    },
+    {
+      "term": "cov_lag",
+      "est": 0.22156164,
+      "se": 0.03205102,
+      "p": 6.46874279e-12
+    },
+    {
+      "term": "drought:cov_lag",
+      "est": -0.07978808,
+      "se": 0.0401119,
+      "p": 0.04682944
+    }
+  ],
+  "value": [
+    {
+      "term": "drought",
+      "est": -0.04375017,
+      "se": 0.01524122,
+      "p": 0.00414346
+    },
+    {
+      "term": "cov_lag",
+      "est": 0.34762987,
+      "se": 0.03246972,
+      "p": 5.17495024e-26
+    },
+    {
+      "term": "drought:cov_lag",
+      "est": -0.00129618,
+      "se": 0.04470494,
+      "p": 0.97687234
+    }
+  ],
+  "bins": [
+    {
+      "term": "cov_bin::5-20%:drought",
+      "est": 0.01955195,
+      "se": 0.00877654,
+      "p": 0.02601388
+    },
+    {
+      "term": "cov_bin::20-40%:drought",
+      "est": 0.03603924,
+      "se": 0.0105559,
+      "p": 0.00065331
+    },
+    {
+      "term": "cov_bin::40% or more:drought",
+      "est": 0.05740865,
+      "se": 0.01913215,
+      "p": 0.00272926
+    },
+    {
+      "term": "drought",
+      "est": -0.03772279,
+      "se": 0.01073348,
+      "p": 0.00045092
+    }
+  ],
+  "indemnity": [
+    {
+      "drought": 0,
+      "cov_bin": "under 5%",
+      "indemnity_per_ha": 1.69532007,
+      "n": 13196
+    },
+    {
+      "drought": 0,
+      "cov_bin": "5-20%",
+      "indemnity_per_ha": 6.44943546,
+      "n": 6105
+    },
+    {
+      "drought": 0,
+      "cov_bin": "20-40%",
+      "indemnity_per_ha": 19.75507705,
+      "n": 2948
+    },
+    {
+      "drought": 0,
+      "cov_bin": "40% or more",
+      "indemnity_per_ha": 57.37496216,
+      "n": 1084
+    },
+    {
+      "drought": 1,
+      "cov_bin": "under 5%",
+      "indemnity_per_ha": 2.66798709,
+      "n": 3798
+    },
+    {
+      "drought": 1,
+      "cov_bin": "5-20%",
+      "indemnity_per_ha": 13.92842993,
+      "n": 2470
+    },
+    {
+      "drought": 1,
+      "cov_bin": "20-40%",
+      "indemnity_per_ha": 68.63781045,
+      "n": 1569
+    },
+    {
+      "drought": 1,
+      "cov_bin": "40% or more",
+      "indemnity_per_ha": 201.96890692,
+      "n": 1058
+    }
+  ],
+  "drought_share_by_year": [
+    {
+      "year": 2000,
+      "share_drought": 0.13259259
+    },
+    {
+      "year": 2001,
+      "share_drought": 0.15097105
+    },
+    {
+      "year": 2002,
+      "share_drought": 0.24725275
+    },
+    {
+      "year": 2003,
+      "share_drought": 0.01060329
+    },
+    {
+      "year": 2004,
+      "share_drought": 0.08509861
+    },
+    {
+      "year": 2005,
+      "share_drought": 0.25455872
+    },
+    {
+      "year": 2006,
+      "share_drought": 0.1083151
+    },
+    {
+      "year": 2007,
+      "share_drought": 0.00912076
+    },
+    {
+      "year": 2008,
+      "share_drought": 0.28154632
+    },
+    {
+      "year": 2009,
+      "share_drought": 0.01986755
+    },
+    {
+      "year": 2010,
+      "share_drought": 0.06231672
+    },
+    {
+      "year": 2011,
+      "share_drought": 0.00912742
+    },
+    {
+      "year": 2012,
+      "share_drought": 0.24723655
+    },
+    {
+      "year": 2013,
+      "share_drought": 0.29558114
+    },
+    {
+      "year": 2014,
+      "share_drought": 0.22580645
+    },
+    {
+      "year": 2015,
+      "share_drought": 0.28016135
+    },
+    {
+      "year": 2016,
+      "share_drought": 0.18567251
+    },
+    {
+      "year": 2017,
+      "share_drought": 0.47076023
+    },
+    {
+      "year": 2018,
+      "share_drought": 0.14322251
+    },
+    {
+      "year": 2019,
+      "share_drought": 0.2479883
+    },
+    {
+      "year": 2020,
+      "share_drought": 0.24542794
+    },
+    {
+      "year": 2021,
+      "share_drought": 0.53623719
+    },
+    {
+      "year": 2022,
+      "share_drought": 0.48592322
+    },
+    {
+      "year": 2023,
+      "share_drought": 0.18626735
+    },
+    {
+      "year": 2024,
+      "share_drought": 0.20145985
+    }
+  ]
+}

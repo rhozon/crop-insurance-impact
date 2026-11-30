@@ -9,7 +9,10 @@ suppressPackageStartupMessages({
 })
 
 outcomes <- c(log_planted = "Grain area planted (log)", log_value = "Value of grain output (log)",
-              soy_yield = "Soybean yield (kg/ha)")
+              soy_yield = "Soybean yield (kg/ha)",
+              log_planted_dt = "Grain area planted (log), net of each municipality's 2000-2005 trend",
+              log_value_dt = "Value of grain output (log), net of each municipality's 2000-2005 trend",
+              soy_yield_dt = "Soybean yield (kg/ha), net of each municipality's 2000-2005 trend")
 
 es_cs <- function(d, y, control, xf = ~ log_pre_area + soy_share_pre) {
   att <- did::att_gt(yname = y, tname = "year", idname = "ibge", gname = "g", data = as.data.frame(d),
@@ -49,7 +52,11 @@ honest <- function(m) {
     l_vec = lvec, Mbarvec = c(0, 0.5, 1, 1.5, 2))
   orig <- HonestDiD::constructOriginalCS(betahat = b[keep], sigma = V[keep, keep], numPrePeriods = pre,
                                          numPostPeriods = post, l_vec = lvec)
-  list(bounds = as.data.table(res)[, .(Mbar, lb, ub)], original = list(lb = orig$lb, ub = orig$ub))
+  # smoothness bounds: M = 0 lets the pre-adoption trend continue linearly; M > 0 lets its slope change
+  sd <- HonestDiD::createSensitivityResults(betahat = b[keep], sigma = V[keep, keep], numPrePeriods = pre,
+                                            numPostPeriods = post, l_vec = lvec, Mvec = c(0, 0.01, 0.02, 0.05))
+  list(bounds = as.data.table(res)[, .(Mbar, lb, ub)], smooth = as.data.table(sd)[, .(M, lb, ub)],
+       original = list(lb = orig$lb, ub = orig$ub))
 }
 
 bacon_dec <- function(d, y) {

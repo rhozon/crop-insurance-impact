@@ -37,6 +37,17 @@ def test_adoption_year_is_the_first_year_above_the_threshold():
     assert g[1] == 2008 and g[2] == 0
 
 
+def test_detrend_removes_each_unit_pre_period_line():
+    years = list(range(2000, 2011))
+    p = pd.DataFrame({"ibge": [1] * 11 + [2] * 11, "year": years * 2,
+                      "y": [1.0 + 0.1 * (t - 2000) for t in years] + [5.0 - 0.2 * (t - 2000) + (2.0 if t >= 2008 else 0) for t in years]})
+    out = panel.detrend(p, "y", (2000, 2005))
+    one = out[p["ibge"] == 1]
+    two = out[p["ibge"] == 2].to_numpy()
+    assert np.allclose(one, 0, atol=1e-12)
+    assert np.allclose(two[:8], 0, atol=1e-12) and np.allclose(two[8:], 2.0)
+
+
 def test_sample_keeps_grain_municipalities_by_pre_period_area():
     p = pd.DataFrame({"ibge": [1, 1, 2, 2], "year": [2001, 2002, 2001, 2002], "planted_ha": [3000, 1000, 100, np.nan]})
     assert panel.sample(p, min_ha=1000) == {1}

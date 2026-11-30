@@ -17,7 +17,9 @@ run <- function(work, results) {
            dlog_value = log_value - shift(log_value), dlog_area = log_planted - shift(log_planted)), by = ibge]
   d[, drought := as.integer(spi6_feb <= -1)]
   d[, uf_year := paste(uf_code, year)]
-  s <- d[year >= 2007 & year <= 2023 & !is.na(cov_lag) & !is.na(spi6_feb)]
+  # South, Southeast and Centre-West: the February SPI-6 (September to February) is the summer crop season there;
+  # in the North and Northeast the main season starts later and the index would measure the dry season
+  s <- d[year >= 2007 & year <= 2023 & !is.na(cov_lag) & !is.na(spi6_feb) & (uf_code %/% 10) %in% c(3, 4, 5)]
   s[, cov_bin := cut(cov_lag, c(-Inf, 0.05, 0.2, 0.4, Inf), labels = c("under 5%", "5-20%", "20-40%", "40% or more"))]
   m_next <- feols(next_dlog_area ~ drought * cov_lag | ibge + uf_year, data = s, cluster = ~ibge)
   m_val <- feols(dlog_value ~ drought * cov_lag | ibge + uf_year, data = s, cluster = ~ibge)

@@ -14,15 +14,15 @@
     natT: 'Brasil: parcela da área de soja, milho e trigo coberta por apólices subvencionadas', subT: 'Subvenção federal paga (R$ milhões, nominais)',
     uf: 'Estado', ufT: 'Cobertura no estado contra o Brasil', br: 'Brasil', cohT: 'Municípios da amostra por ano de adoção (cobertura de 5% ou mais)', never: 'Nunca',
     units: 'Municípios', thr: 'Limiar de adoção', thrs: {g: '5% da área', g1: '1% da área', g10: '10% da área'},
-    outcome: 'Desfecho', outs: {log_planted: 'Área plantada de grãos', log_value: 'Valor da produção de grãos', soy_yield: 'Produtividade da soja (kg/ha)'},
+    outcome: 'Desfecho', outs: {log_planted: 'Área plantada de grãos', log_value: 'Valor da produção de grãos', soy_yield: 'Produtividade da soja (kg/ha)', log_planted_dt: 'Área plantada, sem a tendência 2000-2005 do município', log_value_dt: 'Valor da produção, sem a tendência 2000-2005', soy_yield_dt: 'Produtividade da soja, sem a tendência 2000-2005'},
     est: 'Estimador', ests: {cs_notyet: 'Callaway-Sant\'Anna, controle ainda não tratado', cs_never: 'Callaway-Sant\'Anna, controle nunca tratado', sa: 'Sun-Abraham'},
     e: 'Anos desde a adoção', eff: 'Efeito', effPct: 'Efeito (%)', band: 'Intervalo de 95%',
     cards: ['Efeito médio depois da adoção', 'TWFE ingênuo', 'Teste de tendências prévias (p)', 'Municípios'],
     esNote: 'Antes do ano 0 os coeficientes medem se tratados e controles já se afastavam (deveriam ficar perto de zero). Efeitos em log aparecem em %. Erros-padrão por bootstrap agrupado por município (Callaway-Sant\'Anna) ou agrupados por município (Sun-Abraham).',
     bacT: 'Decomposição de Goodman-Bacon do TWFE', bacH: ['Comparação', 'Peso', 'Estimativa'],
     bacTypes: {'Treated vs Untreated': 'Tratados contra nunca tratados', 'Earlier vs Later Treated': 'Tratados antes contra tratados depois', 'Later vs Earlier Treated': 'Tratados depois contra já tratados (proibida)', 'Treated vs Already Treated': 'Tratados contra já tratados (proibida)', 'Later vs Always Treated': 'Contra sempre tratados (proibida)', 'Earlier vs Later': 'Antes contra depois'},
-    honT: 'Sensibilidade a violações de tendência paralela (Rambachan e Roth): efeito médio nos 3 primeiros anos', mbar: 'M (violação pós como múltiplo da maior pré)', lb: 'Limite inferior', ub: 'Limite superior', orig: 'Intervalo original',
-    honNote: 'Com M = 0 a tendência paralela vale exatamente; com M = 1 a violação depois da adoção pode ser tão grande quanto a maior variação vista antes. Se o intervalo cruza zero, o efeito não sobrevive àquela violação.',
+    honT: 'Sensibilidade a violações de tendência paralela (Rambachan e Roth): efeito médio nos 3 primeiros anos', restr: 'Restrição', restrs: {rm: 'Magnitude relativa (M x maior violação antes)', sd: 'Suavidade (M = 0: a tendência anterior continua em linha reta)'}, mbar: 'M (violação pós como múltiplo da maior pré)', lb: 'Limite inferior', ub: 'Limite superior', orig: 'Intervalo original',
+    honNote: 'Magnitude relativa: com M = 0 a tendência paralela vale exatamente; com M = 1 a violação depois da adoção pode ser tão grande quanto a maior vista antes. Suavidade: com M = 0 a diferença de tendência anterior à adoção continua em linha reta; M maior deixa a inclinação mudar. Se o intervalo cruza zero, o efeito não sobrevive àquela violação. Os limites usam o estudo de evento de Sun-Abraham.',
     resT: 'Efeito de uma seca (SPI-6 de fevereiro abaixo de -1) na variação da área plantada na safra seguinte, por cobertura no ano anterior', bin: 'Cobertura no ano anterior',
     resH: ['Termo', 'Estimativa', 'Erro-padrão', 'p'], terms: {'drought': 'Seca', 'cov_lag': 'Cobertura no ano anterior', 'drought:cov_lag': 'Seca x cobertura'},
     nextT: 'Variação da área plantada na safra seguinte (log)', valT: 'Variação do valor da produção no ano (log)',
@@ -36,15 +36,15 @@
     natT: 'Brazil: share of soybean, corn and wheat area under subsidised policies', subT: 'Federal premium subsidy paid (R$ million, nominal)',
     uf: 'State', ufT: 'Coverage in the state against Brazil', br: 'Brazil', cohT: 'Sample municipalities by year of adoption (coverage of 5% or more)', never: 'Never',
     units: 'Municipalities', thr: 'Adoption threshold', thrs: {g: '5% of area', g1: '1% of area', g10: '10% of area'},
-    outcome: 'Outcome', outs: {log_planted: 'Grain area planted', log_value: 'Value of grain output', soy_yield: 'Soybean yield (kg/ha)'},
+    outcome: 'Outcome', outs: {log_planted: 'Grain area planted', log_value: 'Value of grain output', soy_yield: 'Soybean yield (kg/ha)', log_planted_dt: 'Grain area, net of the municipality\'s 2000-2005 trend', log_value_dt: 'Value of output, net of the 2000-2005 trend', soy_yield_dt: 'Soybean yield, net of the 2000-2005 trend'},
     est: 'Estimator', ests: {cs_notyet: 'Callaway-Sant\'Anna, not-yet-treated controls', cs_never: 'Callaway-Sant\'Anna, never-treated controls', sa: 'Sun-Abraham'},
     e: 'Years since adoption', eff: 'Effect', effPct: 'Effect (%)', band: '95% interval',
     cards: ['Average effect after adoption', 'Naive TWFE', 'Pre-trend test (p)', 'Municipalities'],
     esNote: 'Before year 0 the coefficients show whether treated and controls were already drifting apart (they should sit near zero). Log outcomes are shown in %. Standard errors by bootstrap clustered by municipality (Callaway-Sant\'Anna) or clustered by municipality (Sun-Abraham).',
     bacT: 'Goodman-Bacon decomposition of TWFE', bacH: ['Comparison', 'Weight', 'Estimate'],
     bacTypes: {'Treated vs Untreated': 'Treated vs never treated', 'Earlier vs Later Treated': 'Earlier vs later treated', 'Later vs Earlier Treated': 'Later vs already treated (forbidden)', 'Treated vs Already Treated': 'Treated vs already treated (forbidden)', 'Later vs Always Treated': 'Against always treated (forbidden)', 'Earlier vs Later': 'Earlier vs later'},
-    honT: 'Sensitivity to violations of parallel trends (Rambachan and Roth): average effect over the first 3 years', mbar: 'M (post violation as a multiple of the largest pre)', lb: 'Lower bound', ub: 'Upper bound', orig: 'Original interval',
-    honNote: 'With M = 0 parallel trends hold exactly; with M = 1 the violation after adoption may be as large as the largest change seen before. Where the interval crosses zero, the effect does not survive that violation.',
+    honT: 'Sensitivity to violations of parallel trends (Rambachan and Roth): average effect over the first 3 years', restr: 'Restriction', restrs: {rm: 'Relative magnitude (M x largest violation before)', sd: 'Smoothness (M = 0: the earlier trend carries on in a straight line)'}, mbar: 'M (post violation as a multiple of the largest pre)', lb: 'Lower bound', ub: 'Upper bound', orig: 'Original interval',
+    honNote: 'Relative magnitude: with M = 0 parallel trends hold exactly; with M = 1 the violation after adoption may be as large as the largest seen before. Smoothness: with M = 0 the trend gap before adoption carries on in a straight line; a larger M lets its slope change. Where the interval crosses zero, the effect does not survive that violation. The bounds use the Sun-Abraham event study.',
     resT: 'Effect of a drought (February SPI-6 below -1) on the change in area planted next season, by coverage the year before', bin: 'Coverage the year before',
     resH: ['Term', 'Estimate', 'Std. error', 'p'], terms: {'drought': 'Drought', 'cov_lag': 'Coverage the year before', 'drought:cov_lag': 'Drought x coverage'},
     nextT: 'Change in area planted next season (log)', valT: 'Change in value of output in the year (log)',
@@ -148,7 +148,7 @@
   function tab3() {
     var outs = Object.keys(T.outs).filter(function (o) { return D.es[o]; });
     root.querySelector('.cix-body').innerHTML = '<div class="cix-ctls">' + sel('b-o', T.outcome, outs.map(function (o) { return [o, T.outs[o]]; }), outs[0]) + '</div>' +
-      '<div class="cix-cards" id="b-cards"></div><h4>' + T.bacT + '</h4><div id="b-t"></div>' + canvas('b-c') + '<h4>' + T.honT + '</h4>' + canvas('h-c') + '<p class="cix-note">' + T.honNote + '</p>';
+      '<div class="cix-cards" id="b-cards"></div><h4>' + T.bacT + '</h4><div id="b-t"></div>' + canvas('b-c') + '<h4>' + T.honT + '</h4><div class="cix-ctls">' + sel('h-r', T.restr, [['rm', T.restrs.rm], ['sd', T.restrs.sd]], 'sd') + '</div>' + canvas('h-c') + '<p class="cix-note">' + T.honNote + '</p>';
     function draw() {
       var o = $('b-o').value, R = D.es[o];
       $('b-cards').innerHTML = card(T.cards[1], showTxt(o, R.twfe.att)) + card(T.ests.cs_notyet, showTxt(o, R.cs_notyet.overall.att)) +
@@ -158,15 +158,16 @@
       chart('b-c', {type: 'bar', data: {labels: B.map(function (b) { return T.bacTypes[b.type] || b.type; }), datasets: [
         {label: T.bacH[1], data: B.map(function (b) { return 100 * b.weight; }), backgroundColor: B.map(function (b) { return /Already|Later vs Earlier|Always/.test(b.type) ? COL[4] : COL[0]; })}]},
         options: {indexAxis: 'y', plugins: {legend: {display: false}}, scales: {x: axis(T.bacH[1] + ' (%)', {min: 0})}}});
-      var H = R.honest && R.honest.bounds ? R.honest.bounds : [];
+      var sd = $('h-r').value === 'sd', H = R.honest ? (sd ? R.honest.smooth : R.honest.bounds) || [] : [];
       if (!H.length) { if (charts['h-c']) charts['h-c'].destroy(); return; }
-      var labs = [T.orig].concat(H.map(function (h) { return 'M = ' + fmt(h.Mbar, 1); }));
+      var labs = [T.orig].concat(H.map(function (h) { return 'M = ' + fmt(sd ? h.M : h.Mbar, sd ? 2 : 1); }));
       var lo = [R.honest.original.lb].concat(H.map(function (h) { return h.lb; })), hi = [R.honest.original.ub].concat(H.map(function (h) { return h.ub; }));
       chart('h-c', {type: 'bar', data: {labels: labs, datasets: [
         {label: T.lb + ' / ' + T.ub, data: lo.map(function (l, i) { return [show(o, l), show(o, hi[i])]; }), backgroundColor: labs.map(function (_, i) { return i === 0 ? COL[3] : COL[0]; })}]},
         options: {plugins: {legend: {display: false}}, scales: {y: axis(isLog(o) ? T.effPct : T.eff)}}});
     }
     $('b-o').addEventListener('change', draw);
+    $('h-r').addEventListener('change', draw);
     draw();
   }
 

@@ -4,6 +4,7 @@ from __future__ import annotations
 from pathlib import Path
 
 import duckdb
+import numpy as np
 import pandas as pd
 
 SQL = Path(__file__).resolve().parents[1] / "sql"
@@ -22,6 +23,19 @@ def adoption(p: pd.DataFrame, threshold: float = 0.05, first: int = 2006) -> pd.
     q = p[(p["year"] >= first) & (p["coverage"] >= threshold)]
     g = q.groupby("ibge")["year"].min()
     return g.reindex(sorted(p["ibge"].unique())).fillna(0).astype(int)
+
+
+def detrend(p: pd.DataFrame, col: str, years: tuple[int, int] = PRE) -> pd.Series:
+    """Outcome net of each municipality's own linear trend fitted on the pre-programme years (NaN with fewer
+    than four of them), a robustness check for groups that were already growing faster."""
+    def one(g):
+        pre = g[(g["year"] >= years[0]) & (g["year"] <= years[1])].dropna(subset=[col])
+        if len(pre) < 4:
+            return pd.Series(np.nan, index=g.index)
+        b, a = np.polyfit(pre["year"], pre[col], 1)
+        return g[col] - (a + b * g["year"])
+
+    return p.groupby("ibge", group_keys=False)[["year", col]].apply(one).reindex(p.index)
 
 
 def sample(p: pd.DataFrame, min_ha: float = 1000.0) -> set:

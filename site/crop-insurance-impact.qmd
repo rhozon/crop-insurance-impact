@@ -6,11 +6,11 @@ toc: false
 ---
 
 ::: {.rh-section}
-<div class="rh-kicker">Case Study __NUM__ · Live, __DATE_EN__</div>
+<div class="rh-kicker">Case Study 24 · Live, 30 November 2026</div>
 # Crop Insurance Subsidies in Brazil: Farms, Drought and What the Estimators Say
 
 <p style="font-family:'IBM Plex Mono',monospace; font-size:.8rem; letter-spacing:.02em;">
-Impact evaluation · Staggered difference in differences · Callaway-Sant'Anna · Sun-Abraham · Goodman-Bacon · HonestDiD · Drought index (SPI) · Power calculation · DuckDB SQL · R · Python · JavaScript · __TESTS__ tests
+Impact evaluation · Staggered difference in differences · Callaway-Sant'Anna · Sun-Abraham · Goodman-Bacon · HonestDiD · Drought index (SPI) · Power calculation · DuckDB SQL · R · Python · JavaScript · 40 tests
 </p>
 :::
 
@@ -38,7 +38,7 @@ evaluation of the programme and makes no policy recommendation. The sibling case
 All public, downloaded by a script with no account:
 
 * **The insurance:** every subsidised policy from 2006 to 2025, from the MAPA open data (SISSER, CC BY):
-  __POLICIES__ policies with municipality, crop, area, insured value, premium, subsidy and the indemnity
+  1,710,869 policies with municipality, crop, area, insured value, premium, subsidy and the indemnity
   paid with its main cause (drought, hail, frost, excess rain). The files carry the name and a masked
   document of each farmer; the reader adds the policies up by municipality, year and crop while
   downloading, and never writes a line with a person on disk.
@@ -48,10 +48,10 @@ All public, downloaded by a script with no account:
   Anglia, Open Government Licence; Harris et al., 2020), turned into a six-month Standardised Precipitation
   Index (Guttman, 1999) at each municipality's centroid, from IBGE's municipal mesh.
 
-The sample is the __SAMPLE__ municipalities that planted at least 1,000 hectares of grains on average in
+The sample is the 2,754 municipalities that planted at least 1,000 hectares of grains on average in
 2000-2005, before the programme. A municipality adopts the insurance in the first year in which
 subsidised policies cover 5% or more of its grain area (1% and 10% are shown as alternatives). Coverage
-went up and down with the programme's budget (__COV_PATH__), so the effect measured is that of first
+went up and down with the programme's budget (4% of grain area in 2006, 20% in 2020 and 2021, 9% in 2024), so the effect measured is that of first
 entering the programme, not of a constant level of coverage.
 :::
 
@@ -64,11 +64,11 @@ effect disappears; read how drought and coverage interact; and size your own eva
 calculator.
 
 ```{=html}
-<link rel="stylesheet" href="../assets/case__NUM__/sim.css?v=1">
-<div id="cix-app" data-src="../assets/case__NUM__/data.json?v=1"></div>
+<link rel="stylesheet" href="../assets/case24/sim.css?v=1">
+<div id="cix-app" data-src="../assets/case24/data.json?v=1"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
-<script src="../assets/case__NUM__/core.js?v=1"></script>
-<script src="../assets/case__NUM__/sim.js?v=1"></script>
+<script src="../assets/case24/core.js?v=1"></script>
+<script src="../assets/case24/sim.js?v=1"></script>
 ```
 :::
 
@@ -97,9 +97,12 @@ checks that it gives the same group-time effects as the R package.
 **Parallel trends, tested and stressed.** The years before adoption show whether insured and control
 municipalities were already drifting apart; a pre-test can miss violations (Roth, 2022), so the
 Rambachan and Roth (2023) bounds show how large a violation after adoption, as a multiple of the largest
-one before, the effect survives.
+one before, the effect survives; their smoothness version lets the pre-adoption trend carry on in a
+straight line. As a second check, the estimators are also run on each outcome net of the municipality's
+own linear trend in 2000-2005.
 
-**Drought and resilience.** A drought year is one with February SPI-6 below -1. The change in grain area
+**Drought and resilience.** A drought year is one with February SPI-6 below -1, in the South, Southeast and Centre-West, where that
+window is the summer crop season (in the North and Northeast it would measure the dry season). The change in grain area
 the next season is regressed on drought, coverage the year before and their product, with municipality
 and state-by-year fixed effects, errors clustered by municipality; a version by coverage band shows the
 shape. Indemnities per hectare in drought years show how much of the loss the insurance paid.
@@ -112,7 +115,47 @@ first question when a programme is about to be evaluated.
 ::: {.rh-section}
 ## Result
 
-__RESULT__
+**The naive estimate says the insurance added half again to grain area. It did not.** A regression with
+municipality and year fixed effects finds that adopting the insurance raised grain area by 53%. The
+Goodman-Bacon decomposition shows what it averages: 55% of the weight on insured against never-insured
+municipalities (an estimate of +97%), 23% on earlier against later adopters, and 22% on "forbidden"
+comparisons that use municipalities already insured as controls (-11%). The estimators built for staggered
+adoption give smaller numbers: +22% with Callaway and Sant'Anna against not-yet-treated municipalities,
+going from -3% in the year of adoption to +34% ten years later.
+
+**But the adopters were already growing faster.** In the six years before adoption, insured
+municipalities grew a little faster than their controls in five of them (up to 3.5% in one year, about 6%
+in all), and the joint test of no pre-trend is rejected (p < 0.001). The insurance arrived first where soybeans were advancing. Net of each
+municipality's own 2000-2005 trend, the effect on grain area is zero (-0.4%, standard error 8.8%), and so
+is the effect on the value of output (-10%, standard error 14%). The Rambachan and Roth bounds for the
+average of the first three years after adoption include zero even if parallel trends hold exactly (from
+-18% to +29%). There is no evidence that the subsidy added grain area beyond an expansion already under
+way.
+
+**Soybean yields fell where insurance arrived, and that survives the checks.** Against not-yet-treated
+municipalities, soybean yield is 191 kg per hectare lower after adoption (standard error 52), about 7% of
+the average 2,770 kg. The drop survives letting the pre-adoption trend carry on in a straight line
+(smoothness bounds from -491 to -72 kg for the first three years), though not violations half as large as
+the largest seen before adoption, and against never-treated municipalities alone it is smaller and not
+significant (-71 kg, standard error 62). Lower yields fit both stories the literature tells: insured
+farmers planting riskier land, and taking less care of a covered crop (Smith and Goodwin, 1996). Municipal
+data cannot tell them apart.
+
+**Insurance cushions the year after a drought.** In the South, Southeast and Centre-West (1,900
+municipalities, 2007-2023), a drought cuts the next season's grain area by 3.7% where coverage the year
+before was under 5%. The cut shrinks as coverage rises (by 2.0, 3.6 and 5.7 points in the 5-20%, 20-40% and
+40%-or-more bands) and disappears where 40% or more was insured. In a drought year the indemnity paid was
+R$ 202 per hectare planted in the most insured municipalities, against R$ 2.70 in the least. A drought
+also lowers the value of output in the year by 4.3%, with no difference by coverage: insurance does not
+save the harvest, it replaces the income and keeps the farm planting. A linear interaction of drought and
+coverage gives the opposite sign (p = 0.047), driven by municipalities where insured area exceeds the area
+planted, a mismatch between policy year and crop year; the bands are the result to read.
+
+**What an evaluator would say.** The programme's visible effect is on risk, not on how much is planted:
+it keeps planting going after a drought, while the apparent expansion is the frontier that was already
+moving, and yields fell somewhat where coverage arrived. A credible answer on output would need farm-level
+data or a rule that assigned the subsidy, which the open data do not have; the power calculator shows
+what such a study would need.
 :::
 
 ::: {.rh-section}
@@ -159,7 +202,7 @@ pytest -v                                                  # Python, and the pag
 cd R/tests && Rscript -e 'testthat::test_dir(".")'
 ```
 
-The suite has **__TESTS__ tests** (__TPY__ in Python, __TR__ in R): the insurance reader never returns a
+The suite has **40 tests** (38 in Python, 2 in R): the insurance reader never returns a
 personal field, the panel and adoption cohorts in SQL, the group-time effects against hand computation and
 against the R package, the bias of TWFE on simulated data, the SPI against its definition, the power
 formula against simulation, and the page's calculator against Python. CI runs them on every push.
@@ -170,5 +213,19 @@ formula against simulation, and the page's calculator against Python. CI runs th
 
 Data: MAPA, SISSER, Dados do PSR (CC BY); IBGE, Produção Agrícola Municipal (SIDRA 1612) and municipal mesh (Fonte: IBGE); University of East Anglia Climatic Research Unit, CRU TS 4.09 (Open Government Licence v3.0).
 
-__REFS__
+- Cai, J. (2016). The Impact of Insurance Provision on Household Production and Financial Decisions. *American Economic Journal: Economic Policy*, 8(2), 44-88. [doi:10.1257/pol.20130371](https://doi.org/10.1257/pol.20130371)
+- Callaway, B. and Sant’Anna, P. H. C. (2021). Difference-in-Differences with multiple time periods. *Journal of Econometrics*, 225(2), 200-230. [doi:10.1016/j.jeconom.2020.12.001](https://doi.org/10.1016/j.jeconom.2020.12.001)
+- de Chaisemartin, C. and D’Haultfœuille, X. (2020). Two-Way Fixed Effects Estimators with Heterogeneous Treatment Effects. *American Economic Review*, 110(9), 2964-2996. [doi:10.1257/aer.20181169](https://doi.org/10.1257/aer.20181169)
+- Goodman-Bacon, A. (2021). Difference-in-differences with variation in treatment timing. *Journal of Econometrics*, 225(2), 254-277. [doi:10.1016/j.jeconom.2021.03.014](https://doi.org/10.1016/j.jeconom.2021.03.014)
+- Guttman, N. B. (1999). Accepting The Standardized Precipitation Index: A Calculation Algorithm. *JAWRA Journal of the American Water Resources Association*, 35(2), 311-322. [doi:10.1111/j.1752-1688.1999.tb03592.x](https://doi.org/10.1111/j.1752-1688.1999.tb03592.x)
+- Harris, I., Osborn, T. J., Jones, P. and Lister, D. (2020). Version 4 of the CRU TS monthly high-resolution gridded multivariate climate dataset. *Scientific Data*, 7(1). [doi:10.1038/s41597-020-0453-3](https://doi.org/10.1038/s41597-020-0453-3)
+- Karlan, D., Osei, R., Osei-Akoto, I. and Udry, C. (2014). Agricultural Decisions after Relaxing Credit and Risk Constraints. *The Quarterly Journal of Economics*, 129(2), 597-652. [doi:10.1093/qje/qju002](https://doi.org/10.1093/qje/qju002)
+- McKenzie, D. (2012). Beyond baseline and follow-up: The case for more T in experiments. *Journal of Development Economics*, 99(2), 210-221. [doi:10.1016/j.jdeveco.2012.01.002](https://doi.org/10.1016/j.jdeveco.2012.01.002)
+- Mobarak, A. M. and Rosenzweig, M. R. (2013). Informal Risk Sharing, Index Insurance, and Risk Taking in Developing Countries. *American Economic Review*, 103(3), 375-380. [doi:10.1257/aer.103.3.375](https://doi.org/10.1257/aer.103.3.375)
+- Ozaki, V. A. (2008). Em busca de um novo paradigma para o seguro rural no Brasil. *Revista de Economia e Sociologia Rural*, 46(1), 97-119. [doi:10.1590/s0103-20032008000100005](https://doi.org/10.1590/s0103-20032008000100005)
+- Rambachan, A. and Roth, J. (2023). A More Credible Approach to Parallel Trends. *Review of Economic Studies*, 90(5), 2555-2591. [doi:10.1093/restud/rdad018](https://doi.org/10.1093/restud/rdad018)
+- Roth, J. (2022). Pretest with Caution: Event-Study Estimates after Testing for Parallel Trends. *American Economic Review: Insights*, 4(3), 305-322. [doi:10.1257/aeri.20210236](https://doi.org/10.1257/aeri.20210236)
+- Sant’Anna, P. H. C. and Zhao, J. (2020). Doubly robust difference-in-differences estimators. *Journal of Econometrics*, 219(1), 101-122. [doi:10.1016/j.jeconom.2020.06.003](https://doi.org/10.1016/j.jeconom.2020.06.003)
+- Smith, V. H. and Goodwin, B. K. (1996). Crop Insurance, Moral Hazard, and Agricultural Chemical Use. *American Journal of Agricultural Economics*, 78(2), 428-438. [doi:10.2307/1243714](https://doi.org/10.2307/1243714)
+- Sun, L. and Abraham, S. (2021). Estimating dynamic treatment effects in event studies with heterogeneous treatment effects. *Journal of Econometrics*, 225(2), 175-199. [doi:10.1016/j.jeconom.2020.09.006](https://doi.org/10.1016/j.jeconom.2020.09.006)
 :::

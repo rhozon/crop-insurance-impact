@@ -31,9 +31,28 @@ def clean(x, nd: int = 5):
     return x
 
 
+def scalar(x):
+    """R writes some single numbers as [[x]]; unwrap them (None stays None)."""
+    while isinstance(x, list) and len(x) == 1:
+        x = x[0]
+    return x
+
+
+def tidy_es(es: dict) -> dict:
+    for y, r in es.items():
+        if not isinstance(r, dict) or "twfe" not in r:
+            continue
+        for k in ("cs_never", "cs_notyet"):
+            r[k]["pretest_p"] = scalar(r[k].get("pretest_p"))
+        h = r.get("honest") or {}
+        if "original" in h:
+            h["original"] = {k: scalar(v) for k, v in h["original"].items()}
+    return es
+
+
 def build(data: Path, results: Path) -> dict:
     j = lambda n: json.loads((results / n).read_text(encoding="utf-8"))
-    desc, es, res = j("describe.json"), j("event_study.json"), j("resilience.json")
+    desc, es, res = j("describe.json"), tidy_es(j("event_study.json")), j("resilience.json")
     by = pd.DataFrame(desc["by_uf"])
     by = by[(by["year"] >= 2006) & (by["planted"] > 50000)]
     years = sorted(by["year"].unique().tolist())

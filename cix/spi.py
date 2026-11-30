@@ -12,6 +12,19 @@ import pandas as pd
 from scipy import stats
 
 
+def thom(x: np.ndarray) -> tuple[float, float] | None:
+    """Gamma shape and scale by Thom's approximation to maximum likelihood; None without variation."""
+    x = np.asarray(x, float)
+    x = x[x > 0]
+    if len(x) < 5:
+        return None
+    A = np.log(x.mean()) - np.log(x).mean()
+    if not np.isfinite(A) or A <= 1e-9:
+        return None
+    a = (1 + np.sqrt(1 + 4 * A / 3)) / (4 * A)
+    return float(a), float(x.mean() / a)
+
+
 def spi(x: pd.Series, scale: int = 6, calib: tuple[str, str] = ("1981", "2010")) -> pd.Series:
     acc = x.rolling(scale, min_periods=scale).sum()
     out = pd.Series(np.nan, index=x.index)
@@ -22,10 +35,10 @@ def spi(x: pd.Series, scale: int = 6, calib: tuple[str, str] = ("1981", "2010"))
         if len(ref) < 10:
             continue
         q = float((ref <= 0).mean())
-        pos = ref[ref > 0]
-        if len(pos) < 5:
+        fit = thom(ref.values)
+        if fit is None:
             continue
-        a, _, b = stats.gamma.fit(pos.values, floc=0)
+        a, b = fit
         h = q + (1 - q) * stats.gamma.cdf(cur.clip(lower=0).values, a, loc=0, scale=b)
         h = np.where(cur.values <= 0, q / 2 if q > 0 else 1e-6, h)
         out.loc[cur.index] = stats.norm.ppf(np.clip(h, 1e-6, 1 - 1e-6))

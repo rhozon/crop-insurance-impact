@@ -40,6 +40,16 @@ def test_aggregate_sums_by_municipality_year_crop_and_drops_people():
     assert t["indemnity_hail"] == pytest.approx(5000) and t["indemnity_drought"] == 0
 
 
+def test_export_unwraps_r_scalars():
+    from cix import export
+
+    es = {"y": {"twfe": {}, "cs_never": {"pretest_p": [[0.012]]}, "cs_notyet": {"pretest_p": None},
+                "honest": {"original": {"lb": [[-1.5]], "ub": [[2.0]]}}}, "n_units": 5}
+    out = export.tidy_es(es)["y"]
+    assert out["cs_never"]["pretest_p"] == 0.012 and out["cs_notyet"]["pretest_p"] is None
+    assert out["honest"]["original"] == {"lb": -1.5, "ub": 2.0}
+
+
 @pytest.mark.parametrize("raw,canon", [("Soja", "soja"), ("Milho 2ª safra", "milho"), ("MILHO", "milho"), ("Trigo", "trigo"),
                                        ("Uva", "outras"), ("Café", "outras"), ("Milho 1ª safra", "milho")])
 def test_crop_names(raw, canon):

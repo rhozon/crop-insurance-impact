@@ -50,6 +50,9 @@ def step_data(data: Path) -> None:
     a["soy_share_pre"] = a["ibge"].map((pre["pre_soy"] / pre["pre_all"]).fillna(0))
     a["log_planted"] = np.log(a["planted_ha"].where(a["planted_ha"] > 0))
     a["log_value"] = np.log(a["value_brl_k"].where(a["value_brl_k"] > 0))
+    a = a.sort_values(["ibge", "year"]).reset_index(drop=True)
+    for c in ("log_planted", "log_value", "soy_yield"):
+        a[c + "_dt"] = panel.detrend(a, c)
     a.to_parquet(w / "analysis.parquet")
     p.to_parquet(w / "panel_all.parquet")
     print("analysis", a["ibge"].nunique(), "municipalities;", a.groupby("ibge")["g"].first().value_counts().sort_index().to_dict())

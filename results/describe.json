@@ -1,0 +1,5777 @@
+{
+ "national": [
+  {
+   "year": 2000,
+   "planted": 27877405.0,
+   "insured": 0.0,
+   "subsidy": 0.0,
+   "indemnity": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "year": 2001,
+   "planted": 28631649.0,
+   "insured": 0.0,
+   "subsidy": 0.0,
+   "indemnity": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "year": 2002,
+   "planted": 30832852.0,
+   "insured": 0.0,
+   "subsidy": 0.0,
+   "indemnity": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "year": 2003,
+   "planted": 34433603.0,
+   "insured": 0.0,
+   "subsidy": 0.0,
+   "indemnity": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "year": 2004,
+   "planted": 37277052.0,
+   "insured": 0.0,
+   "subsidy": 0.0,
+   "indemnity": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "year": 2005,
+   "planted": 38039247.0,
+   "insured": 0.0,
+   "subsidy": 0.0,
+   "indemnity": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "year": 2006,
+   "planted": 36851557.0,
+   "insured": 1635433.0,
+   "subsidy": 22287569.51,
+   "indemnity": 1326926.79,
+   "coverage": 0.04438
+  },
+  {
+   "year": 2007,
+   "planted": 36437289.0,
+   "insured": 2039069.0,
+   "subsidy": 39228900.82,
+   "indemnity": 4444313.27,
+   "coverage": 0.05596
+  },
+  {
+   "year": 2008,
+   "planted": 38385411.0,
+   "insured": 3957052.0,
+   "subsidy": 111727850.7,
+   "indemnity": 146237078.74,
+   "coverage": 0.10309
+  },
+  {
+   "year": 2009,
+   "planted": 38344881.0,
+   "insured": 5267860.0,
+   "subsidy": 169623182.77,
+   "indemnity": 114995325.72,
+   "coverage": 0.13738
+  },
+  {
+   "year": 2010,
+   "planted": 38484841.0,
+   "insured": 4167173.0,
+   "subsidy": 128077138.0,
+   "indemnity": 43546250.46,
+   "coverage": 0.10828
+  },
+  {
+   "year": 2011,
+   "planted": 39813722.0,
+   "insured": 3927628.0,
+   "subsidy": 165026572.8,
+   "indemnity": 320607986.97,
+   "coverage": 0.09865
+  },
+  {
+   "year": 2012,
+   "planted": 42097550.0,
+   "insured": 4290811.0,
+   "subsidy": 216473754.81,
+   "indemnity": 136262375.53,
+   "coverage": 0.10193
+  },
+  {
+   "year": 2013,
+   "planted": 45885623.0,
+   "insured": 8158091.0,
+   "subsidy": 414943437.74,
+   "indemnity": 450415519.32,
+   "coverage": 0.17779
+  },
+  {
+   "year": 2014,
+   "planted": 48988138.0,
+   "insured": 8275535.0,
+   "subsidy": 514544495.03,
+   "indemnity": 504152054.74,
+   "coverage": 0.16893
+  },
+  {
+   "year": 2015,
+   "planted": 50545059.0,
+   "insured": 2350110.0,
+   "subsidy": 198729466.26,
+   "indemnity": 220531638.01,
+   "coverage": 0.0465
+  },
+  {
+   "year": 2016,
+   "planted": 51557931.0,
+   "insured": 4997222.94,
+   "subsidy": 283349296.09,
+   "indemnity": 352613643.79,
+   "coverage": 0.09692
+  },
+  {
+   "year": 2017,
+   "planted": 53656173.0,
+   "insured": 4294132.25,
+   "subsidy": 257221949.42,
+   "indemnity": 148327594.69,
+   "coverage": 0.08003
+  },
+  {
+   "year": 2018,
+   "planted": 53476709.0,
+   "insured": 4250111.44,
+   "subsidy": 270366628.77,
+   "indemnity": 752957934.98,
+   "coverage": 0.07948
+  },
+  {
+   "year": 2019,
+   "planted": 55838278.0,
+   "insured": 6020344.74,
+   "subsidy": 328695912.18,
+   "indemnity": 722986095.1,
+   "coverage": 0.10782
+  },
+  {
+   "year": 2020,
+   "planted": 57994500.0,
+   "insured": 11789422.99,
+   "subsidy": 694091084.19,
+   "indemnity": 960555272.12187,
+   "coverage": 0.20329
+  },
+  {
+   "year": 2021,
+   "planted": 61372838.0,
+   "insured": 12037613.89,
+   "subsidy": 915410704.39,
+   "indemnity": 8917898409.77612,
+   "coverage": 0.19614
+  },
+  {
+   "year": 2022,
+   "planted": 65775713.0,
+   "insured": 6196223.01,
+   "subsidy": 856096931.71,
+   "indemnity": 1147883175.95,
+   "coverage": 0.0942
+  },
+  {
+   "year": 2023,
+   "planted": 70317259.0,
+   "insured": 4731254.54,
+   "subsidy": 642955171.35,
+   "indemnity": 482651148.63,
+   "coverage": 0.06728
+  },
+  {
+   "year": 2024,
+   "planted": 70543298.0,
+   "insured": 6194238.2,
+   "subsidy": 706340847.66,
+   "indemnity": 657857038.83,
+   "coverage": 0.08781
+  }
+ ],
+ "by_uf": [
+  {
+   "uf_code": 11,
+   "year": 2000,
+   "planted": 141753.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 11,
+   "year": 2001,
+   "planted": 126707.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 11,
+   "year": 2002,
+   "planted": 116542.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 11,
+   "year": 2003,
+   "planted": 147235.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 11,
+   "year": 2004,
+   "planted": 177129.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 11,
+   "year": 2005,
+   "planted": 197325.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 11,
+   "year": 2006,
+   "planted": 228319.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 11,
+   "year": 2007,
+   "planted": 213000.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 11,
+   "year": 2008,
+   "planted": 235051.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 11,
+   "year": 2009,
+   "planted": 265117.0,
+   "insured": 5139.0,
+   "coverage": 0.01938
+  },
+  {
+   "uf_code": 11,
+   "year": 2010,
+   "planted": 291812.0,
+   "insured": 4370.0,
+   "coverage": 0.01498
+  },
+  {
+   "uf_code": 11,
+   "year": 2011,
+   "planted": 292668.0,
+   "insured": 8494.0,
+   "coverage": 0.02902
+  },
+  {
+   "uf_code": 11,
+   "year": 2012,
+   "planted": 307180.0,
+   "insured": 6605.0,
+   "coverage": 0.0215
+  },
+  {
+   "uf_code": 11,
+   "year": 2013,
+   "planted": 328018.0,
+   "insured": 6753.0,
+   "coverage": 0.02059
+  },
+  {
+   "uf_code": 11,
+   "year": 2014,
+   "planted": 349393.0,
+   "insured": 6449.0,
+   "coverage": 0.01846
+  },
+  {
+   "uf_code": 11,
+   "year": 2015,
+   "planted": 409557.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 11,
+   "year": 2016,
+   "planted": 412989.0,
+   "insured": 1026.0,
+   "coverage": 0.00248
+  },
+  {
+   "uf_code": 11,
+   "year": 2017,
+   "planted": 495819.0,
+   "insured": 547.13,
+   "coverage": 0.0011
+  },
+  {
+   "uf_code": 11,
+   "year": 2018,
+   "planted": 486229.0,
+   "insured": 2474.3,
+   "coverage": 0.00509
+  },
+  {
+   "uf_code": 11,
+   "year": 2019,
+   "planted": 569923.0,
+   "insured": 4138.07,
+   "coverage": 0.00726
+  },
+  {
+   "uf_code": 11,
+   "year": 2020,
+   "planted": 639251.0,
+   "insured": 18254.9,
+   "coverage": 0.02856
+  },
+  {
+   "uf_code": 11,
+   "year": 2021,
+   "planted": 696439.0,
+   "insured": 31119.88,
+   "coverage": 0.04468
+  },
+  {
+   "uf_code": 11,
+   "year": 2022,
+   "planted": 811763.0,
+   "insured": 14160.39,
+   "coverage": 0.01744
+  },
+  {
+   "uf_code": 11,
+   "year": 2023,
+   "planted": 946535.0,
+   "insured": 4029.69,
+   "coverage": 0.00426
+  },
+  {
+   "uf_code": 11,
+   "year": 2024,
+   "planted": 993334.0,
+   "insured": 12494.52,
+   "coverage": 0.01258
+  },
+  {
+   "uf_code": 12,
+   "year": 2000,
+   "planted": 31813.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 12,
+   "year": 2001,
+   "planted": 29473.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 12,
+   "year": 2002,
+   "planted": 33611.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 12,
+   "year": 2003,
+   "planted": 34067.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 12,
+   "year": 2004,
+   "planted": 43473.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 12,
+   "year": 2005,
+   "planted": 40892.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 12,
+   "year": 2006,
+   "planted": 37891.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 12,
+   "year": 2007,
+   "planted": 37165.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 12,
+   "year": 2008,
+   "planted": 31900.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 12,
+   "year": 2009,
+   "planted": 27953.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 12,
+   "year": 2010,
+   "planted": 39884.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 12,
+   "year": 2011,
+   "planted": 36921.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 12,
+   "year": 2012,
+   "planted": 43833.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 12,
+   "year": 2013,
+   "planted": 45546.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 12,
+   "year": 2014,
+   "planted": 45493.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 12,
+   "year": 2015,
+   "planted": 41876.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 12,
+   "year": 2016,
+   "planted": 36487.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 12,
+   "year": 2017,
+   "planted": 34977.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 12,
+   "year": 2018,
+   "planted": 30620.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 12,
+   "year": 2019,
+   "planted": 30630.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 12,
+   "year": 2020,
+   "planted": 33150.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 12,
+   "year": 2021,
+   "planted": 40290.0,
+   "insured": 510.0,
+   "coverage": 0.01266
+  },
+  {
+   "uf_code": 12,
+   "year": 2022,
+   "planted": 47030.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 12,
+   "year": 2023,
+   "planted": 52841.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 12,
+   "year": 2024,
+   "planted": 55103.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 13,
+   "year": 2000,
+   "planted": 13229.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 13,
+   "year": 2001,
+   "planted": 10834.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 13,
+   "year": 2002,
+   "planted": 12299.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 13,
+   "year": 2003,
+   "planted": 15540.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 13,
+   "year": 2004,
+   "planted": 15216.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 13,
+   "year": 2005,
+   "planted": 21289.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 13,
+   "year": 2006,
+   "planted": 22474.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 13,
+   "year": 2007,
+   "planted": 16926.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 13,
+   "year": 2008,
+   "planted": 12105.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 13,
+   "year": 2009,
+   "planted": 12404.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 13,
+   "year": 2010,
+   "planted": 14132.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 13,
+   "year": 2011,
+   "planted": 14674.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 13,
+   "year": 2012,
+   "planted": 14800.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 13,
+   "year": 2013,
+   "planted": 11257.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 13,
+   "year": 2014,
+   "planted": 7529.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 13,
+   "year": 2015,
+   "planted": 6604.0,
+   "insured": 1540.0,
+   "coverage": 0.23319
+  },
+  {
+   "uf_code": 13,
+   "year": 2016,
+   "planted": 3920.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 13,
+   "year": 2017,
+   "planted": 3638.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 13,
+   "year": 2018,
+   "planted": 3612.0,
+   "insured": 200.0,
+   "coverage": 0.05537
+  },
+  {
+   "uf_code": 13,
+   "year": 2019,
+   "planted": 5390.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 13,
+   "year": 2020,
+   "planted": 5766.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 13,
+   "year": 2021,
+   "planted": 5882.0,
+   "insured": 2849.4,
+   "coverage": 0.48443
+  },
+  {
+   "uf_code": 13,
+   "year": 2022,
+   "planted": 8454.0,
+   "insured": 524.94,
+   "coverage": 0.06209
+  },
+  {
+   "uf_code": 13,
+   "year": 2023,
+   "planted": 11577.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 13,
+   "year": 2024,
+   "planted": 30619.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 14,
+   "year": 2000,
+   "planted": 15200.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 14,
+   "year": 2001,
+   "planted": 10300.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 14,
+   "year": 2002,
+   "planted": 14050.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 14,
+   "year": 2003,
+   "planted": 16000.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 14,
+   "year": 2004,
+   "planted": 24200.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 14,
+   "year": 2005,
+   "planted": 25200.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 14,
+   "year": 2006,
+   "planted": 23200.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 14,
+   "year": 2007,
+   "planted": 13500.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 14,
+   "year": 2008,
+   "planted": 14500.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 14,
+   "year": 2009,
+   "planted": 7900.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 14,
+   "year": 2010,
+   "planted": 7900.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 14,
+   "year": 2011,
+   "planted": 10100.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 14,
+   "year": 2012,
+   "planted": 11500.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 14,
+   "year": 2013,
+   "planted": 20961.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 14,
+   "year": 2014,
+   "planted": 22181.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 14,
+   "year": 2015,
+   "planted": 29041.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 14,
+   "year": 2016,
+   "planted": 29165.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 14,
+   "year": 2017,
+   "planted": 25350.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 14,
+   "year": 2018,
+   "planted": 46825.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 14,
+   "year": 2019,
+   "planted": 49551.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 14,
+   "year": 2020,
+   "planted": 63700.0,
+   "insured": 550.0,
+   "coverage": 0.00863
+  },
+  {
+   "uf_code": 14,
+   "year": 2021,
+   "planted": 92551.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 14,
+   "year": 2022,
+   "planted": 118505.0,
+   "insured": 2867.0,
+   "coverage": 0.02419
+  },
+  {
+   "uf_code": 14,
+   "year": 2023,
+   "planted": 141971.0,
+   "insured": 1019.0,
+   "coverage": 0.00718
+  },
+  {
+   "uf_code": 14,
+   "year": 2024,
+   "planted": 135373.0,
+   "insured": 2634.0,
+   "coverage": 0.01946
+  },
+  {
+   "uf_code": 15,
+   "year": 2000,
+   "planted": 422159.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 15,
+   "year": 2001,
+   "planted": 320362.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 15,
+   "year": 2002,
+   "planted": 277568.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 15,
+   "year": 2003,
+   "planted": 301171.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 15,
+   "year": 2004,
+   "planted": 329911.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 15,
+   "year": 2005,
+   "planted": 346914.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 15,
+   "year": 2006,
+   "planted": 350655.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 15,
+   "year": 2007,
+   "planted": 327214.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 15,
+   "year": 2008,
+   "planted": 337470.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 15,
+   "year": 2009,
+   "planted": 315974.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 15,
+   "year": 2010,
+   "planted": 289119.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 15,
+   "year": 2011,
+   "planted": 316652.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 15,
+   "year": 2012,
+   "planted": 335621.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 15,
+   "year": 2013,
+   "planted": 410768.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 15,
+   "year": 2014,
+   "planted": 448321.0,
+   "insured": 161.0,
+   "coverage": 0.00036
+  },
+  {
+   "uf_code": 15,
+   "year": 2015,
+   "planted": 565927.0,
+   "insured": 2035.0,
+   "coverage": 0.0036
+  },
+  {
+   "uf_code": 15,
+   "year": 2016,
+   "planted": 632274.0,
+   "insured": 883.84,
+   "coverage": 0.0014
+  },
+  {
+   "uf_code": 15,
+   "year": 2017,
+   "planted": 767378.0,
+   "insured": 1954.58,
+   "coverage": 0.00255
+  },
+  {
+   "uf_code": 15,
+   "year": 2018,
+   "planted": 784250.0,
+   "insured": 3409.28,
+   "coverage": 0.00435
+  },
+  {
+   "uf_code": 15,
+   "year": 2019,
+   "planted": 836886.0,
+   "insured": 5524.12,
+   "coverage": 0.0066
+  },
+  {
+   "uf_code": 15,
+   "year": 2020,
+   "planted": 964016.0,
+   "insured": 22049.59,
+   "coverage": 0.02287
+  },
+  {
+   "uf_code": 15,
+   "year": 2021,
+   "planted": 1115852.0,
+   "insured": 48370.62,
+   "coverage": 0.04335
+  },
+  {
+   "uf_code": 15,
+   "year": 2022,
+   "planted": 1245150.0,
+   "insured": 10235.25,
+   "coverage": 0.00822
+  },
+  {
+   "uf_code": 15,
+   "year": 2023,
+   "planted": 1492794.0,
+   "insured": 1723.99,
+   "coverage": 0.00115
+  },
+  {
+   "uf_code": 15,
+   "year": 2024,
+   "planted": 1671986.0,
+   "insured": 44253.72,
+   "coverage": 0.02647
+  },
+  {
+   "uf_code": 16,
+   "year": 2000,
+   "planted": 1220.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 16,
+   "year": 2001,
+   "planted": 1895.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 16,
+   "year": 2002,
+   "planted": 2000.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 16,
+   "year": 2003,
+   "planted": 1500.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 16,
+   "year": 2004,
+   "planted": 1625.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 16,
+   "year": 2005,
+   "planted": 1568.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 16,
+   "year": 2006,
+   "planted": 1795.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 16,
+   "year": 2007,
+   "planted": 2162.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 16,
+   "year": 2008,
+   "planted": 3190.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 16,
+   "year": 2009,
+   "planted": 3500.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 16,
+   "year": 2010,
+   "planted": 3600.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 16,
+   "year": 2011,
+   "planted": 3147.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 16,
+   "year": 2012,
+   "planted": 2600.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 16,
+   "year": 2013,
+   "planted": 6820.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 16,
+   "year": 2014,
+   "planted": 19370.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 16,
+   "year": 2015,
+   "planted": 13122.0,
+   "insured": 19.0,
+   "coverage": 0.00145
+  },
+  {
+   "uf_code": 16,
+   "year": 2016,
+   "planted": 17114.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 16,
+   "year": 2017,
+   "planted": 20729.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 16,
+   "year": 2018,
+   "planted": 20208.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 16,
+   "year": 2019,
+   "planted": 20724.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 16,
+   "year": 2020,
+   "planted": 21606.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 16,
+   "year": 2021,
+   "planted": 8053.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 16,
+   "year": 2022,
+   "planted": 9010.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 16,
+   "year": 2023,
+   "planted": 9722.0,
+   "insured": 35.0,
+   "coverage": 0.0036
+  },
+  {
+   "uf_code": 16,
+   "year": 2024,
+   "planted": 9300.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 17,
+   "year": 2000,
+   "planted": 116544.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 17,
+   "year": 2001,
+   "planted": 144346.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 17,
+   "year": 2002,
+   "planted": 171657.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 17,
+   "year": 2003,
+   "planted": 221756.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 17,
+   "year": 2004,
+   "planted": 326801.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 17,
+   "year": 2005,
+   "planted": 433482.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 17,
+   "year": 2006,
+   "planted": 403320.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 17,
+   "year": 2007,
+   "planted": 381620.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 17,
+   "year": 2008,
+   "planted": 418131.0,
+   "insured": 19861.0,
+   "coverage": 0.0475
+  },
+  {
+   "uf_code": 17,
+   "year": 2009,
+   "planted": 390434.0,
+   "insured": 30667.0,
+   "coverage": 0.07855
+  },
+  {
+   "uf_code": 17,
+   "year": 2010,
+   "planted": 436104.0,
+   "insured": 26896.0,
+   "coverage": 0.06167
+  },
+  {
+   "uf_code": 17,
+   "year": 2011,
+   "planted": 482490.0,
+   "insured": 16473.0,
+   "coverage": 0.03414
+  },
+  {
+   "uf_code": 17,
+   "year": 2012,
+   "planted": 512436.0,
+   "insured": 17122.0,
+   "coverage": 0.03341
+  },
+  {
+   "uf_code": 17,
+   "year": 2013,
+   "planted": 632110.0,
+   "insured": 82066.0,
+   "coverage": 0.12983
+  },
+  {
+   "uf_code": 17,
+   "year": 2014,
+   "planted": 841669.0,
+   "insured": 120176.0,
+   "coverage": 0.14278
+  },
+  {
+   "uf_code": 17,
+   "year": 2015,
+   "planted": 992109.0,
+   "insured": 18137.0,
+   "coverage": 0.01828
+  },
+  {
+   "uf_code": 17,
+   "year": 2016,
+   "planted": 1007003.0,
+   "insured": 55108.39,
+   "coverage": 0.05473
+  },
+  {
+   "uf_code": 17,
+   "year": 2017,
+   "planted": 1068779.0,
+   "insured": 60604.08,
+   "coverage": 0.0567
+  },
+  {
+   "uf_code": 17,
+   "year": 2018,
+   "planted": 1116455.0,
+   "insured": 66578.21,
+   "coverage": 0.05963
+  },
+  {
+   "uf_code": 17,
+   "year": 2019,
+   "planted": 1164402.0,
+   "insured": 149694.33,
+   "coverage": 0.12856
+  },
+  {
+   "uf_code": 17,
+   "year": 2020,
+   "planted": 1279307.0,
+   "insured": 225088.27,
+   "coverage": 0.17595
+  },
+  {
+   "uf_code": 17,
+   "year": 2021,
+   "planted": 1448352.0,
+   "insured": 191574.39,
+   "coverage": 0.13227
+  },
+  {
+   "uf_code": 17,
+   "year": 2022,
+   "planted": 1589383.0,
+   "insured": 86414.63,
+   "coverage": 0.05437
+  },
+  {
+   "uf_code": 17,
+   "year": 2023,
+   "planted": 1858539.0,
+   "insured": 20507.22,
+   "coverage": 0.01103
+  },
+  {
+   "uf_code": 17,
+   "year": 2024,
+   "planted": 1899293.0,
+   "insured": 75678.22,
+   "coverage": 0.03985
+  },
+  {
+   "uf_code": 21,
+   "year": 2000,
+   "planted": 498475.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 21,
+   "year": 2001,
+   "planted": 534669.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 21,
+   "year": 2002,
+   "planted": 563648.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 21,
+   "year": 2003,
+   "planted": 634802.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 21,
+   "year": 2004,
+   "planted": 711826.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 21,
+   "year": 2005,
+   "planted": 753737.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 21,
+   "year": 2006,
+   "planted": 749797.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 21,
+   "year": 2007,
+   "planted": 752779.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 21,
+   "year": 2008,
+   "planted": 774565.0,
+   "insured": 14905.0,
+   "coverage": 0.01924
+  },
+  {
+   "uf_code": 21,
+   "year": 2009,
+   "planted": 766819.0,
+   "insured": 20452.0,
+   "coverage": 0.02667
+  },
+  {
+   "uf_code": 21,
+   "year": 2010,
+   "planted": 878570.0,
+   "insured": 28778.0,
+   "coverage": 0.03276
+  },
+  {
+   "uf_code": 21,
+   "year": 2011,
+   "planted": 911836.0,
+   "insured": 18121.0,
+   "coverage": 0.01987
+  },
+  {
+   "uf_code": 21,
+   "year": 2012,
+   "planted": 1008078.0,
+   "insured": 26096.0,
+   "coverage": 0.02589
+  },
+  {
+   "uf_code": 21,
+   "year": 2013,
+   "planted": 1075907.0,
+   "insured": 80152.0,
+   "coverage": 0.0745
+  },
+  {
+   "uf_code": 21,
+   "year": 2014,
+   "planted": 1229425.0,
+   "insured": 89347.0,
+   "coverage": 0.07267
+  },
+  {
+   "uf_code": 21,
+   "year": 2015,
+   "planted": 1217971.0,
+   "insured": 5431.0,
+   "coverage": 0.00446
+  },
+  {
+   "uf_code": 21,
+   "year": 2016,
+   "planted": 1117763.0,
+   "insured": 33823.5,
+   "coverage": 0.03026
+  },
+  {
+   "uf_code": 21,
+   "year": 2017,
+   "planted": 1288175.0,
+   "insured": 18655.08,
+   "coverage": 0.01448
+  },
+  {
+   "uf_code": 21,
+   "year": 2018,
+   "planted": 1339352.0,
+   "insured": 37042.74,
+   "coverage": 0.02766
+  },
+  {
+   "uf_code": 21,
+   "year": 2019,
+   "planted": 1403694.0,
+   "insured": 46657.54,
+   "coverage": 0.03324
+  },
+  {
+   "uf_code": 21,
+   "year": 2020,
+   "planted": 1416490.0,
+   "insured": 148881.89,
+   "coverage": 0.10511
+  },
+  {
+   "uf_code": 21,
+   "year": 2021,
+   "planted": 1506693.0,
+   "insured": 156048.23,
+   "coverage": 0.10357
+  },
+  {
+   "uf_code": 21,
+   "year": 2022,
+   "planted": 1614546.0,
+   "insured": 57227.24,
+   "coverage": 0.03544
+  },
+  {
+   "uf_code": 21,
+   "year": 2023,
+   "planted": 1725349.0,
+   "insured": 12557.44,
+   "coverage": 0.00728
+  },
+  {
+   "uf_code": 21,
+   "year": 2024,
+   "planted": 1798988.0,
+   "insured": 85903.52,
+   "coverage": 0.04775
+  },
+  {
+   "uf_code": 22,
+   "year": 2000,
+   "planted": 315319.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 22,
+   "year": 2001,
+   "planted": 340691.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 22,
+   "year": 2002,
+   "planted": 368398.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 22,
+   "year": 2003,
+   "planted": 396293.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 22,
+   "year": 2004,
+   "planted": 458935.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 22,
+   "year": 2005,
+   "planted": 493564.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 22,
+   "year": 2006,
+   "planted": 524337.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 22,
+   "year": 2007,
+   "planted": 523468.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 22,
+   "year": 2008,
+   "planted": 544693.0,
+   "insured": 5866.0,
+   "coverage": 0.01077
+  },
+  {
+   "uf_code": 22,
+   "year": 2009,
+   "planted": 607165.0,
+   "insured": 22589.0,
+   "coverage": 0.0372
+  },
+  {
+   "uf_code": 22,
+   "year": 2010,
+   "planted": 653135.0,
+   "insured": 25103.0,
+   "coverage": 0.03843
+  },
+  {
+   "uf_code": 22,
+   "year": 2011,
+   "planted": 734352.0,
+   "insured": 20832.0,
+   "coverage": 0.02837
+  },
+  {
+   "uf_code": 22,
+   "year": 2012,
+   "planted": 799693.0,
+   "insured": 47932.0,
+   "coverage": 0.05994
+  },
+  {
+   "uf_code": 22,
+   "year": 2013,
+   "planted": 935304.0,
+   "insured": 94449.0,
+   "coverage": 0.10098
+  },
+  {
+   "uf_code": 22,
+   "year": 2014,
+   "planted": 1032430.0,
+   "insured": 109691.0,
+   "coverage": 0.10625
+  },
+  {
+   "uf_code": 22,
+   "year": 2015,
+   "planted": 1077895.0,
+   "insured": 15868.0,
+   "coverage": 0.01472
+  },
+  {
+   "uf_code": 22,
+   "year": 2016,
+   "planted": 1046822.0,
+   "insured": 15210.98,
+   "coverage": 0.01453
+  },
+  {
+   "uf_code": 22,
+   "year": 2017,
+   "planted": 1166625.0,
+   "insured": 13163.08,
+   "coverage": 0.01128
+  },
+  {
+   "uf_code": 22,
+   "year": 2018,
+   "planted": 1191798.0,
+   "insured": 14448.0,
+   "coverage": 0.01212
+  },
+  {
+   "uf_code": 22,
+   "year": 2019,
+   "planted": 1216995.0,
+   "insured": 25607.1,
+   "coverage": 0.02104
+  },
+  {
+   "uf_code": 22,
+   "year": 2020,
+   "planted": 1225743.0,
+   "insured": 85264.05,
+   "coverage": 0.06956
+  },
+  {
+   "uf_code": 22,
+   "year": 2021,
+   "planted": 1353986.0,
+   "insured": 69312.48,
+   "coverage": 0.05119
+  },
+  {
+   "uf_code": 22,
+   "year": 2022,
+   "planted": 1458200.0,
+   "insured": 23236.01,
+   "coverage": 0.01593
+  },
+  {
+   "uf_code": 22,
+   "year": 2023,
+   "planted": 1547317.0,
+   "insured": 2571.28,
+   "coverage": 0.00166
+  },
+  {
+   "uf_code": 22,
+   "year": 2024,
+   "planted": 1522601.0,
+   "insured": 18534.7,
+   "coverage": 0.01217
+  },
+  {
+   "uf_code": 23,
+   "year": 2000,
+   "planted": 613626.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 23,
+   "year": 2001,
+   "planted": 619265.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 23,
+   "year": 2002,
+   "planted": 703079.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 23,
+   "year": 2003,
+   "planted": 708541.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 23,
+   "year": 2004,
+   "planted": 656027.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 23,
+   "year": 2005,
+   "planted": 568963.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 23,
+   "year": 2006,
+   "planted": 639505.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 23,
+   "year": 2007,
+   "planted": 680251.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 23,
+   "year": 2008,
+   "planted": 694566.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 23,
+   "year": 2009,
+   "planted": 715009.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 23,
+   "year": 2010,
+   "planted": 553004.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 23,
+   "year": 2011,
+   "planted": 725301.0,
+   "insured": 44.0,
+   "coverage": 6e-05
+  },
+  {
+   "uf_code": 23,
+   "year": 2012,
+   "planted": 537104.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 23,
+   "year": 2013,
+   "planted": 360877.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 23,
+   "year": 2014,
+   "planted": 474619.0,
+   "insured": 45.0,
+   "coverage": 9e-05
+  },
+  {
+   "uf_code": 23,
+   "year": 2015,
+   "planted": 495927.0,
+   "insured": 144.0,
+   "coverage": 0.00029
+  },
+  {
+   "uf_code": 23,
+   "year": 2016,
+   "planted": 475646.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 23,
+   "year": 2017,
+   "planted": 562831.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 23,
+   "year": 2018,
+   "planted": 570293.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 23,
+   "year": 2019,
+   "planted": 524476.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 23,
+   "year": 2020,
+   "planted": 538714.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 23,
+   "year": 2021,
+   "planted": 559217.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 23,
+   "year": 2022,
+   "planted": 586011.0,
+   "insured": 61.0,
+   "coverage": 0.0001
+  },
+  {
+   "uf_code": 23,
+   "year": 2023,
+   "planted": 605242.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 23,
+   "year": 2024,
+   "planted": 575978.0,
+   "insured": 83.0,
+   "coverage": 0.00014
+  },
+  {
+   "uf_code": 24,
+   "year": 2000,
+   "planted": 97390.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 24,
+   "year": 2001,
+   "planted": 81589.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 24,
+   "year": 2002,
+   "planted": 103134.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 24,
+   "year": 2003,
+   "planted": 109131.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 24,
+   "year": 2004,
+   "planted": 124587.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 24,
+   "year": 2005,
+   "planted": 63084.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 24,
+   "year": 2006,
+   "planted": 86065.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 24,
+   "year": 2007,
+   "planted": 81918.0,
+   "insured": 227.0,
+   "coverage": 0.00277
+  },
+  {
+   "uf_code": 24,
+   "year": 2008,
+   "planted": 89886.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 24,
+   "year": 2009,
+   "planted": 90735.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 24,
+   "year": 2010,
+   "planted": 30847.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 24,
+   "year": 2011,
+   "planted": 73777.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 24,
+   "year": 2012,
+   "planted": 23205.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 24,
+   "year": 2013,
+   "planted": 42761.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 24,
+   "year": 2014,
+   "planted": 47897.0,
+   "insured": 331.0,
+   "coverage": 0.00691
+  },
+  {
+   "uf_code": 24,
+   "year": 2015,
+   "planted": 42915.0,
+   "insured": 314.0,
+   "coverage": 0.00732
+  },
+  {
+   "uf_code": 24,
+   "year": 2016,
+   "planted": 36866.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 24,
+   "year": 2017,
+   "planted": 35404.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 24,
+   "year": 2018,
+   "planted": 44783.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 24,
+   "year": 2019,
+   "planted": 59896.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 24,
+   "year": 2020,
+   "planted": 58887.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 24,
+   "year": 2021,
+   "planted": 45473.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 24,
+   "year": 2022,
+   "planted": 60387.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 24,
+   "year": 2023,
+   "planted": 66528.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 24,
+   "year": 2024,
+   "planted": 71055.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 25,
+   "year": 2000,
+   "planted": 175484.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 25,
+   "year": 2001,
+   "planted": 139483.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 25,
+   "year": 2002,
+   "planted": 164814.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 25,
+   "year": 2003,
+   "planted": 182611.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 25,
+   "year": 2004,
+   "planted": 194527.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 25,
+   "year": 2005,
+   "planted": 163255.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 25,
+   "year": 2006,
+   "planted": 185091.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 25,
+   "year": 2007,
+   "planted": 163284.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 25,
+   "year": 2008,
+   "planted": 192868.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 25,
+   "year": 2009,
+   "planted": 191901.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 25,
+   "year": 2010,
+   "planted": 98898.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 25,
+   "year": 2011,
+   "planted": 164678.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 25,
+   "year": 2012,
+   "planted": 78522.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 25,
+   "year": 2013,
+   "planted": 50321.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 25,
+   "year": 2014,
+   "planted": 85986.0,
+   "insured": 179.0,
+   "coverage": 0.00208
+  },
+  {
+   "uf_code": 25,
+   "year": 2015,
+   "planted": 65286.0,
+   "insured": 12.0,
+   "coverage": 0.00018
+  },
+  {
+   "uf_code": 25,
+   "year": 2016,
+   "planted": 83798.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 25,
+   "year": 2017,
+   "planted": 84454.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 25,
+   "year": 2018,
+   "planted": 100290.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 25,
+   "year": 2019,
+   "planted": 92791.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 25,
+   "year": 2020,
+   "planted": 97765.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 25,
+   "year": 2021,
+   "planted": 86374.0,
+   "insured": 2084.0,
+   "coverage": 0.02413
+  },
+  {
+   "uf_code": 25,
+   "year": 2022,
+   "planted": 98893.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 25,
+   "year": 2023,
+   "planted": 101039.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 25,
+   "year": 2024,
+   "planted": 106853.0,
+   "insured": 80.0,
+   "coverage": 0.00075
+  },
+  {
+   "uf_code": 26,
+   "year": 2000,
+   "planted": 299676.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 26,
+   "year": 2001,
+   "planted": 259025.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 26,
+   "year": 2002,
+   "planted": 263073.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 26,
+   "year": 2003,
+   "planted": 283476.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 26,
+   "year": 2004,
+   "planted": 273978.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 26,
+   "year": 2005,
+   "planted": 270689.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 26,
+   "year": 2006,
+   "planted": 285608.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 26,
+   "year": 2007,
+   "planted": 285832.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 26,
+   "year": 2008,
+   "planted": 303717.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 26,
+   "year": 2009,
+   "planted": 308937.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 26,
+   "year": 2010,
+   "planted": 252655.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 26,
+   "year": 2011,
+   "planted": 296665.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 26,
+   "year": 2012,
+   "planted": 256466.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 26,
+   "year": 2013,
+   "planted": 56332.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 26,
+   "year": 2014,
+   "planted": 215407.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 26,
+   "year": 2015,
+   "planted": 196187.0,
+   "insured": 67.0,
+   "coverage": 0.00034
+  },
+  {
+   "uf_code": 26,
+   "year": 2016,
+   "planted": 222514.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 26,
+   "year": 2017,
+   "planted": 199008.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 26,
+   "year": 2018,
+   "planted": 185695.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 26,
+   "year": 2019,
+   "planted": 169246.0,
+   "insured": 98.0,
+   "coverage": 0.00058
+  },
+  {
+   "uf_code": 26,
+   "year": 2020,
+   "planted": 178021.0,
+   "insured": 61.42,
+   "coverage": 0.00035
+  },
+  {
+   "uf_code": 26,
+   "year": 2021,
+   "planted": 184055.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 26,
+   "year": 2022,
+   "planted": 193735.0,
+   "insured": 433.0,
+   "coverage": 0.00224
+  },
+  {
+   "uf_code": 26,
+   "year": 2023,
+   "planted": 184957.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 26,
+   "year": 2024,
+   "planted": 184168.0,
+   "insured": 130.0,
+   "coverage": 0.00071
+  },
+  {
+   "uf_code": 27,
+   "year": 2000,
+   "planted": 72186.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 27,
+   "year": 2001,
+   "planted": 72439.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 27,
+   "year": 2002,
+   "planted": 69361.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 27,
+   "year": 2003,
+   "planted": 54078.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 27,
+   "year": 2004,
+   "planted": 65621.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 27,
+   "year": 2005,
+   "planted": 76920.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 27,
+   "year": 2006,
+   "planted": 73681.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 27,
+   "year": 2007,
+   "planted": 73306.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 27,
+   "year": 2008,
+   "planted": 80180.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 27,
+   "year": 2009,
+   "planted": 70568.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 27,
+   "year": 2010,
+   "planted": 53233.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 27,
+   "year": 2011,
+   "planted": 49152.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 27,
+   "year": 2012,
+   "planted": 17072.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 27,
+   "year": 2013,
+   "planted": 29008.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 27,
+   "year": 2014,
+   "planted": 34480.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 27,
+   "year": 2015,
+   "planted": 34502.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 27,
+   "year": 2016,
+   "planted": 29853.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 27,
+   "year": 2017,
+   "planted": 42644.0,
+   "insured": 330.0,
+   "coverage": 0.00774
+  },
+  {
+   "uf_code": 27,
+   "year": 2018,
+   "planted": 34300.0,
+   "insured": 641.94,
+   "coverage": 0.01872
+  },
+  {
+   "uf_code": 27,
+   "year": 2019,
+   "planted": 41768.0,
+   "insured": 781.29,
+   "coverage": 0.01871
+  },
+  {
+   "uf_code": 27,
+   "year": 2020,
+   "planted": 39747.0,
+   "insured": 1025.15,
+   "coverage": 0.02579
+  },
+  {
+   "uf_code": 27,
+   "year": 2021,
+   "planted": 59090.0,
+   "insured": 2343.95,
+   "coverage": 0.03967
+  },
+  {
+   "uf_code": 27,
+   "year": 2022,
+   "planted": 57705.0,
+   "insured": 1752.0,
+   "coverage": 0.03036
+  },
+  {
+   "uf_code": 27,
+   "year": 2023,
+   "planted": 60154.0,
+   "insured": 153.0,
+   "coverage": 0.00254
+  },
+  {
+   "uf_code": 27,
+   "year": 2024,
+   "planted": 57513.0,
+   "insured": 1170.0,
+   "coverage": 0.02034
+  },
+  {
+   "uf_code": 28,
+   "year": 2000,
+   "planted": 86300.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 28,
+   "year": 2001,
+   "planted": 93625.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 28,
+   "year": 2002,
+   "planted": 100432.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 28,
+   "year": 2003,
+   "planted": 131080.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 28,
+   "year": 2004,
+   "planted": 132389.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 28,
+   "year": 2005,
+   "planted": 126551.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 28,
+   "year": 2006,
+   "planted": 140534.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 28,
+   "year": 2007,
+   "planted": 156412.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 28,
+   "year": 2008,
+   "planted": 170055.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 28,
+   "year": 2009,
+   "planted": 172941.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 28,
+   "year": 2010,
+   "planted": 182068.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 28,
+   "year": 2011,
+   "planted": 173922.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 28,
+   "year": 2012,
+   "planted": 153933.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 28,
+   "year": 2013,
+   "planted": 161154.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 28,
+   "year": 2014,
+   "planted": 178409.0,
+   "insured": 17.0,
+   "coverage": 0.0001
+  },
+  {
+   "uf_code": 28,
+   "year": 2015,
+   "planted": 175135.0,
+   "insured": 145.0,
+   "coverage": 0.00083
+  },
+  {
+   "uf_code": 28,
+   "year": 2016,
+   "planted": 172285.0,
+   "insured": 59.0,
+   "coverage": 0.00034
+  },
+  {
+   "uf_code": 28,
+   "year": 2017,
+   "planted": 169462.0,
+   "insured": 1266.53,
+   "coverage": 0.00747
+  },
+  {
+   "uf_code": 28,
+   "year": 2018,
+   "planted": 145126.0,
+   "insured": 4240.01,
+   "coverage": 0.02922
+  },
+  {
+   "uf_code": 28,
+   "year": 2019,
+   "planted": 148624.0,
+   "insured": 15560.15,
+   "coverage": 0.10469
+  },
+  {
+   "uf_code": 28,
+   "year": 2020,
+   "planted": 152103.0,
+   "insured": 33714.88,
+   "coverage": 0.22166
+  },
+  {
+   "uf_code": 28,
+   "year": 2021,
+   "planted": 175237.0,
+   "insured": 47684.73,
+   "coverage": 0.27212
+  },
+  {
+   "uf_code": 28,
+   "year": 2022,
+   "planted": 176093.0,
+   "insured": 30584.54,
+   "coverage": 0.17368
+  },
+  {
+   "uf_code": 28,
+   "year": 2023,
+   "planted": 184915.0,
+   "insured": 2000.66,
+   "coverage": 0.01082
+  },
+  {
+   "uf_code": 28,
+   "year": 2024,
+   "planted": 178893.0,
+   "insured": 9031.56,
+   "coverage": 0.05049
+  },
+  {
+   "uf_code": 29,
+   "year": 2000,
+   "planted": 1302623.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 29,
+   "year": 2001,
+   "planted": 1379388.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 29,
+   "year": 2002,
+   "planted": 1505592.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 29,
+   "year": 2003,
+   "planted": 1649939.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 29,
+   "year": 2004,
+   "planted": 1632978.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 29,
+   "year": 2005,
+   "planted": 1672637.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 29,
+   "year": 2006,
+   "planted": 1671813.0,
+   "insured": 4099.0,
+   "coverage": 0.00245
+  },
+  {
+   "uf_code": 29,
+   "year": 2007,
+   "planted": 1694328.0,
+   "insured": 20801.0,
+   "coverage": 0.01228
+  },
+  {
+   "uf_code": 29,
+   "year": 2008,
+   "planted": 1730347.0,
+   "insured": 85928.0,
+   "coverage": 0.04966
+  },
+  {
+   "uf_code": 29,
+   "year": 2009,
+   "planted": 1841298.0,
+   "insured": 181901.0,
+   "coverage": 0.09879
+  },
+  {
+   "uf_code": 29,
+   "year": 2010,
+   "planted": 1826787.0,
+   "insured": 206016.0,
+   "coverage": 0.11278
+  },
+  {
+   "uf_code": 29,
+   "year": 2011,
+   "planted": 1844668.0,
+   "insured": 99625.0,
+   "coverage": 0.05401
+  },
+  {
+   "uf_code": 29,
+   "year": 2012,
+   "planted": 1702572.0,
+   "insured": 68112.0,
+   "coverage": 0.04001
+  },
+  {
+   "uf_code": 29,
+   "year": 2013,
+   "planted": 1890864.0,
+   "insured": 232771.0,
+   "coverage": 0.1231
+  },
+  {
+   "uf_code": 29,
+   "year": 2014,
+   "planted": 2102266.0,
+   "insured": 227801.0,
+   "coverage": 0.10836
+  },
+  {
+   "uf_code": 29,
+   "year": 2015,
+   "planted": 2254946.0,
+   "insured": 25230.0,
+   "coverage": 0.01119
+  },
+  {
+   "uf_code": 29,
+   "year": 2016,
+   "planted": 2160814.0,
+   "insured": 69478.39,
+   "coverage": 0.03215
+  },
+  {
+   "uf_code": 29,
+   "year": 2017,
+   "planted": 2200307.0,
+   "insured": 66104.42,
+   "coverage": 0.03004
+  },
+  {
+   "uf_code": 29,
+   "year": 2018,
+   "planted": 2245939.0,
+   "insured": 57875.41,
+   "coverage": 0.02577
+  },
+  {
+   "uf_code": 29,
+   "year": 2019,
+   "planted": 2198688.0,
+   "insured": 84657.67,
+   "coverage": 0.0385
+  },
+  {
+   "uf_code": 29,
+   "year": 2020,
+   "planted": 2220380.0,
+   "insured": 176728.97,
+   "coverage": 0.07959
+  },
+  {
+   "uf_code": 29,
+   "year": 2021,
+   "planted": 2320723.0,
+   "insured": 175511.73,
+   "coverage": 0.07563
+  },
+  {
+   "uf_code": 29,
+   "year": 2022,
+   "planted": 2444923.0,
+   "insured": 63864.26,
+   "coverage": 0.02612
+  },
+  {
+   "uf_code": 29,
+   "year": 2023,
+   "planted": 2623285.0,
+   "insured": 6775.77,
+   "coverage": 0.00258
+  },
+  {
+   "uf_code": 29,
+   "year": 2024,
+   "planted": 2624085.0,
+   "insured": 61261.38,
+   "coverage": 0.02335
+  },
+  {
+   "uf_code": 31,
+   "year": 2000,
+   "planted": 1846218.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 31,
+   "year": 2001,
+   "planted": 1852743.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 31,
+   "year": 2002,
+   "planted": 1932881.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 31,
+   "year": 2003,
+   "planted": 2169883.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 31,
+   "year": 2004,
+   "planted": 2465752.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 31,
+   "year": 2005,
+   "planted": 2489728.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 31,
+   "year": 2006,
+   "planted": 2353338.0,
+   "insured": 11008.0,
+   "coverage": 0.00468
+  },
+  {
+   "uf_code": 31,
+   "year": 2007,
+   "planted": 2224735.0,
+   "insured": 86606.0,
+   "coverage": 0.03893
+  },
+  {
+   "uf_code": 31,
+   "year": 2008,
+   "planted": 2230755.0,
+   "insured": 414456.0,
+   "coverage": 0.18579
+  },
+  {
+   "uf_code": 31,
+   "year": 2009,
+   "planted": 2240542.0,
+   "insured": 414362.0,
+   "coverage": 0.18494
+  },
+  {
+   "uf_code": 31,
+   "year": 2010,
+   "planted": 2234623.0,
+   "insured": 189515.0,
+   "coverage": 0.08481
+  },
+  {
+   "uf_code": 31,
+   "year": 2011,
+   "planted": 2239171.0,
+   "insured": 126979.0,
+   "coverage": 0.05671
+  },
+  {
+   "uf_code": 31,
+   "year": 2012,
+   "planted": 2323074.0,
+   "insured": 132814.0,
+   "coverage": 0.05717
+  },
+  {
+   "uf_code": 31,
+   "year": 2013,
+   "planted": 2468284.0,
+   "insured": 479511.0,
+   "coverage": 0.19427
+  },
+  {
+   "uf_code": 31,
+   "year": 2014,
+   "planted": 2637063.0,
+   "insured": 449955.0,
+   "coverage": 0.17063
+  },
+  {
+   "uf_code": 31,
+   "year": 2015,
+   "planted": 2692202.0,
+   "insured": 31178.0,
+   "coverage": 0.01158
+  },
+  {
+   "uf_code": 31,
+   "year": 2016,
+   "planted": 2773255.0,
+   "insured": 153267.74,
+   "coverage": 0.05527
+  },
+  {
+   "uf_code": 31,
+   "year": 2017,
+   "planted": 2703631.0,
+   "insured": 129452.74,
+   "coverage": 0.04788
+  },
+  {
+   "uf_code": 31,
+   "year": 2018,
+   "planted": 2631290.0,
+   "insured": 92984.79,
+   "coverage": 0.03534
+  },
+  {
+   "uf_code": 31,
+   "year": 2019,
+   "planted": 2838584.0,
+   "insured": 154373.57,
+   "coverage": 0.05438
+  },
+  {
+   "uf_code": 31,
+   "year": 2020,
+   "planted": 2930420.0,
+   "insured": 477104.91,
+   "coverage": 0.16281
+  },
+  {
+   "uf_code": 31,
+   "year": 2021,
+   "planted": 3206854.0,
+   "insured": 755844.6,
+   "coverage": 0.2357
+  },
+  {
+   "uf_code": 31,
+   "year": 2022,
+   "planted": 3438113.0,
+   "insured": 208156.07,
+   "coverage": 0.06054
+  },
+  {
+   "uf_code": 31,
+   "year": 2023,
+   "planted": 3583345.0,
+   "insured": 183952.04,
+   "coverage": 0.05134
+  },
+  {
+   "uf_code": 31,
+   "year": 2024,
+   "planted": 3534654.0,
+   "insured": 272591.1,
+   "coverage": 0.07712
+  },
+  {
+   "uf_code": 32,
+   "year": 2000,
+   "planted": 45504.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 32,
+   "year": 2001,
+   "planted": 46581.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 32,
+   "year": 2002,
+   "planted": 53640.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 32,
+   "year": 2003,
+   "planted": 51390.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 32,
+   "year": 2004,
+   "planted": 50207.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 32,
+   "year": 2005,
+   "planted": 45920.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 32,
+   "year": 2006,
+   "planted": 39393.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 32,
+   "year": 2007,
+   "planted": 37634.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 32,
+   "year": 2008,
+   "planted": 37292.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 32,
+   "year": 2009,
+   "planted": 37671.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 32,
+   "year": 2010,
+   "planted": 28122.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 32,
+   "year": 2011,
+   "planted": 34426.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 32,
+   "year": 2012,
+   "planted": 31704.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 32,
+   "year": 2013,
+   "planted": 26486.0,
+   "insured": 158.0,
+   "coverage": 0.00597
+  },
+  {
+   "uf_code": 32,
+   "year": 2014,
+   "planted": 21809.0,
+   "insured": 211.0,
+   "coverage": 0.00967
+  },
+  {
+   "uf_code": 32,
+   "year": 2015,
+   "planted": 18642.0,
+   "insured": 80.0,
+   "coverage": 0.00429
+  },
+  {
+   "uf_code": 32,
+   "year": 2016,
+   "planted": 13305.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 32,
+   "year": 2017,
+   "planted": 13122.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 32,
+   "year": 2018,
+   "planted": 13930.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 32,
+   "year": 2019,
+   "planted": 13130.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 32,
+   "year": 2020,
+   "planted": 12822.0,
+   "insured": 126.0,
+   "coverage": 0.00983
+  },
+  {
+   "uf_code": 32,
+   "year": 2021,
+   "planted": 13787.0,
+   "insured": 8.5,
+   "coverage": 0.00062
+  },
+  {
+   "uf_code": 32,
+   "year": 2022,
+   "planted": 15704.0,
+   "insured": 63.07,
+   "coverage": 0.00402
+  },
+  {
+   "uf_code": 32,
+   "year": 2023,
+   "planted": 19765.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 32,
+   "year": 2024,
+   "planted": 17188.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2000,
+   "planted": 16366.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2001,
+   "planted": 14385.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2002,
+   "planted": 11424.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2003,
+   "planted": 10685.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2004,
+   "planted": 11497.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2005,
+   "planted": 11834.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2006,
+   "planted": 10891.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2007,
+   "planted": 10453.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2008,
+   "planted": 8083.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2009,
+   "planted": 7809.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2010,
+   "planted": 7053.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2011,
+   "planted": 7353.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2012,
+   "planted": 6165.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2013,
+   "planted": 5639.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2014,
+   "planted": 4737.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2015,
+   "planted": 2440.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2016,
+   "planted": 2817.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2017,
+   "planted": 2763.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2018,
+   "planted": 2544.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2019,
+   "planted": 1784.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2020,
+   "planted": 1655.0,
+   "insured": 22.3,
+   "coverage": 0.01347
+  },
+  {
+   "uf_code": 33,
+   "year": 2021,
+   "planted": 2096.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2022,
+   "planted": 2625.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2023,
+   "planted": 2719.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 33,
+   "year": 2024,
+   "planted": 2273.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 35,
+   "year": 2000,
+   "planted": 1633382.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 35,
+   "year": 2001,
+   "planted": 1674485.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 35,
+   "year": 2002,
+   "planted": 1681932.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 35,
+   "year": 2003,
+   "planted": 1804330.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 35,
+   "year": 2004,
+   "planted": 1907500.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 35,
+   "year": 2005,
+   "planted": 1912731.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 35,
+   "year": 2006,
+   "planted": 1754900.0,
+   "insured": 129949.0,
+   "coverage": 0.07405
+  },
+  {
+   "uf_code": 35,
+   "year": 2007,
+   "planted": 1424080.0,
+   "insured": 133061.0,
+   "coverage": 0.09344
+  },
+  {
+   "uf_code": 35,
+   "year": 2008,
+   "planted": 1571627.0,
+   "insured": 217282.0,
+   "coverage": 0.13825
+  },
+  {
+   "uf_code": 35,
+   "year": 2009,
+   "planted": 1325529.0,
+   "insured": 286759.0,
+   "coverage": 0.21634
+  },
+  {
+   "uf_code": 35,
+   "year": 2010,
+   "planted": 1326050.0,
+   "insured": 167691.0,
+   "coverage": 0.12646
+  },
+  {
+   "uf_code": 35,
+   "year": 2011,
+   "planted": 1330739.0,
+   "insured": 297049.0,
+   "coverage": 0.22322
+  },
+  {
+   "uf_code": 35,
+   "year": 2012,
+   "planted": 1445963.0,
+   "insured": 331229.0,
+   "coverage": 0.22907
+  },
+  {
+   "uf_code": 35,
+   "year": 2013,
+   "planted": 1469168.0,
+   "insured": 597720.0,
+   "coverage": 0.40684
+  },
+  {
+   "uf_code": 35,
+   "year": 2014,
+   "planted": 1555079.0,
+   "insured": 572520.0,
+   "coverage": 0.36816
+  },
+  {
+   "uf_code": 35,
+   "year": 2015,
+   "planted": 1701812.0,
+   "insured": 199379.0,
+   "coverage": 0.11716
+  },
+  {
+   "uf_code": 35,
+   "year": 2016,
+   "planted": 1818587.0,
+   "insured": 431984.78,
+   "coverage": 0.23754
+  },
+  {
+   "uf_code": 35,
+   "year": 2017,
+   "planted": 1941389.0,
+   "insured": 392535.74,
+   "coverage": 0.20219
+  },
+  {
+   "uf_code": 35,
+   "year": 2018,
+   "planted": 1944178.0,
+   "insured": 387276.96,
+   "coverage": 0.1992
+  },
+  {
+   "uf_code": 35,
+   "year": 2019,
+   "planted": 2053729.0,
+   "insured": 543577.2,
+   "coverage": 0.26468
+  },
+  {
+   "uf_code": 35,
+   "year": 2020,
+   "planted": 2085784.0,
+   "insured": 923244.01,
+   "coverage": 0.44264
+  },
+  {
+   "uf_code": 35,
+   "year": 2021,
+   "planted": 2033481.0,
+   "insured": 896648.84,
+   "coverage": 0.44094
+  },
+  {
+   "uf_code": 35,
+   "year": 2022,
+   "planted": 2245554.0,
+   "insured": 526130.38,
+   "coverage": 0.2343
+  },
+  {
+   "uf_code": 35,
+   "year": 2023,
+   "planted": 2348340.0,
+   "insured": 428397.07,
+   "coverage": 0.18243
+  },
+  {
+   "uf_code": 35,
+   "year": 2024,
+   "planted": 2277914.0,
+   "insured": 544725.15,
+   "coverage": 0.23913
+  },
+  {
+   "uf_code": 41,
+   "year": 2000,
+   "planted": 6374840.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 41,
+   "year": 2001,
+   "planted": 6597016.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 41,
+   "year": 2002,
+   "planted": 6927941.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 41,
+   "year": 2003,
+   "planted": 7750389.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 41,
+   "year": 2004,
+   "planted": 7839864.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 41,
+   "year": 2005,
+   "planted": 7597529.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 41,
+   "year": 2006,
+   "planted": 7295614.0,
+   "insured": 1034176.0,
+   "coverage": 0.14175
+  },
+  {
+   "uf_code": 41,
+   "year": 2007,
+   "planted": 7619708.0,
+   "insured": 1048370.0,
+   "coverage": 0.13759
+  },
+  {
+   "uf_code": 41,
+   "year": 2008,
+   "planted": 8068310.0,
+   "insured": 1478765.0,
+   "coverage": 0.18328
+  },
+  {
+   "uf_code": 41,
+   "year": 2009,
+   "planted": 8191870.0,
+   "insured": 2041078.0,
+   "coverage": 0.24916
+  },
+  {
+   "uf_code": 41,
+   "year": 2010,
+   "planted": 7909720.0,
+   "insured": 1518899.0,
+   "coverage": 0.19203
+  },
+  {
+   "uf_code": 41,
+   "year": 2011,
+   "planted": 8088029.0,
+   "insured": 1712659.0,
+   "coverage": 0.21175
+  },
+  {
+   "uf_code": 41,
+   "year": 2012,
+   "planted": 8261983.0,
+   "insured": 1708718.0,
+   "coverage": 0.20682
+  },
+  {
+   "uf_code": 41,
+   "year": 2013,
+   "planted": 8774480.0,
+   "insured": 2619469.0,
+   "coverage": 0.29853
+  },
+  {
+   "uf_code": 41,
+   "year": 2014,
+   "planted": 8959289.0,
+   "insured": 2475791.0,
+   "coverage": 0.27634
+  },
+  {
+   "uf_code": 41,
+   "year": 2015,
+   "planted": 9000786.0,
+   "insured": 1173765.0,
+   "coverage": 0.13041
+  },
+  {
+   "uf_code": 41,
+   "year": 2016,
+   "planted": 9140636.0,
+   "insured": 1735971.18,
+   "coverage": 0.18992
+  },
+  {
+   "uf_code": 41,
+   "year": 2017,
+   "planted": 9017804.0,
+   "insured": 1523566.39,
+   "coverage": 0.16895
+  },
+  {
+   "uf_code": 41,
+   "year": 2018,
+   "planted": 8882510.0,
+   "insured": 1504330.58,
+   "coverage": 0.16936
+  },
+  {
+   "uf_code": 41,
+   "year": 2019,
+   "planted": 9086445.0,
+   "insured": 1983814.88,
+   "coverage": 0.21833
+  },
+  {
+   "uf_code": 41,
+   "year": 2020,
+   "planted": 9348315.0,
+   "insured": 3288780.8,
+   "coverage": 0.3518
+  },
+  {
+   "uf_code": 41,
+   "year": 2021,
+   "planted": 9534649.0,
+   "insured": 3613332.59,
+   "coverage": 0.37897
+  },
+  {
+   "uf_code": 41,
+   "year": 2022,
+   "planted": 9949721.0,
+   "insured": 2245431.81,
+   "coverage": 0.22568
+  },
+  {
+   "uf_code": 41,
+   "year": 2023,
+   "planted": 9885965.0,
+   "insured": 1685125.04,
+   "coverage": 0.17046
+  },
+  {
+   "uf_code": 41,
+   "year": 2024,
+   "planted": 9701517.0,
+   "insured": 2034624.69,
+   "coverage": 0.20972
+  },
+  {
+   "uf_code": 42,
+   "year": 2000,
+   "planted": 1069319.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 42,
+   "year": 2001,
+   "planted": 1145972.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 42,
+   "year": 2002,
+   "planted": 1129425.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 42,
+   "year": 2003,
+   "planted": 1191054.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 42,
+   "year": 2004,
+   "planted": 1215616.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 42,
+   "year": 2005,
+   "planted": 1210729.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 42,
+   "year": 2006,
+   "planted": 1177847.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 42,
+   "year": 2007,
+   "planted": 1162364.0,
+   "insured": 942.0,
+   "coverage": 0.00081
+  },
+  {
+   "uf_code": 42,
+   "year": 2008,
+   "planted": 1212069.0,
+   "insured": 87225.0,
+   "coverage": 0.07196
+  },
+  {
+   "uf_code": 42,
+   "year": 2009,
+   "planted": 1151103.0,
+   "insured": 106085.0,
+   "coverage": 0.09216
+  },
+  {
+   "uf_code": 42,
+   "year": 2010,
+   "planted": 1110121.0,
+   "insured": 86938.0,
+   "coverage": 0.07831
+  },
+  {
+   "uf_code": 42,
+   "year": 2011,
+   "planted": 1076121.0,
+   "insured": 114880.0,
+   "coverage": 0.10675
+  },
+  {
+   "uf_code": 42,
+   "year": 2012,
+   "planted": 1044197.0,
+   "insured": 126417.0,
+   "coverage": 0.12107
+  },
+  {
+   "uf_code": 42,
+   "year": 2013,
+   "planted": 1085083.0,
+   "insured": 168334.0,
+   "coverage": 0.15513
+  },
+  {
+   "uf_code": 42,
+   "year": 2014,
+   "planted": 1097715.0,
+   "insured": 194392.0,
+   "coverage": 0.17709
+  },
+  {
+   "uf_code": 42,
+   "year": 2015,
+   "planted": 1087648.0,
+   "insured": 60061.0,
+   "coverage": 0.05522
+  },
+  {
+   "uf_code": 42,
+   "year": 2016,
+   "planted": 1085430.0,
+   "insured": 105838.06,
+   "coverage": 0.09751
+  },
+  {
+   "uf_code": 42,
+   "year": 2017,
+   "planted": 1083731.0,
+   "insured": 93313.5,
+   "coverage": 0.0861
+  },
+  {
+   "uf_code": 42,
+   "year": 2018,
+   "planted": 1061462.0,
+   "insured": 50188.46,
+   "coverage": 0.04728
+  },
+  {
+   "uf_code": 42,
+   "year": 2019,
+   "planted": 1058522.0,
+   "insured": 72333.58,
+   "coverage": 0.06833
+  },
+  {
+   "uf_code": 42,
+   "year": 2020,
+   "planted": 1066031.0,
+   "insured": 224890.61,
+   "coverage": 0.21096
+  },
+  {
+   "uf_code": 42,
+   "year": 2021,
+   "planted": 1124815.0,
+   "insured": 236614.1,
+   "coverage": 0.21036
+  },
+  {
+   "uf_code": 42,
+   "year": 2022,
+   "planted": 1219246.0,
+   "insured": 118797.1,
+   "coverage": 0.09743
+  },
+  {
+   "uf_code": 42,
+   "year": 2023,
+   "planted": 1237259.0,
+   "insured": 107291.23,
+   "coverage": 0.08672
+  },
+  {
+   "uf_code": 42,
+   "year": 2024,
+   "planted": 1231711.0,
+   "insured": 116354.65,
+   "coverage": 0.09447
+  },
+  {
+   "uf_code": 43,
+   "year": 2000,
+   "planted": 5128865.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 43,
+   "year": 2001,
+   "planted": 5267613.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 43,
+   "year": 2002,
+   "planted": 5572395.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 43,
+   "year": 2003,
+   "planted": 6072641.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 43,
+   "year": 2004,
+   "planted": 6412479.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 43,
+   "year": 2005,
+   "planted": 6230212.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 43,
+   "year": 2006,
+   "planted": 5990012.0,
+   "insured": 47.0,
+   "coverage": 1e-05
+  },
+  {
+   "uf_code": 43,
+   "year": 2007,
+   "planted": 6106459.0,
+   "insured": 18639.0,
+   "coverage": 0.00305
+  },
+  {
+   "uf_code": 43,
+   "year": 2008,
+   "planted": 6160798.0,
+   "insured": 318977.0,
+   "coverage": 0.05178
+  },
+  {
+   "uf_code": 43,
+   "year": 2009,
+   "planted": 6068790.0,
+   "insured": 394938.0,
+   "coverage": 0.06508
+  },
+  {
+   "uf_code": 43,
+   "year": 2010,
+   "planted": 5960655.0,
+   "insured": 364622.0,
+   "coverage": 0.06117
+  },
+  {
+   "uf_code": 43,
+   "year": 2011,
+   "planted": 6108088.0,
+   "insured": 494344.0,
+   "coverage": 0.08093
+  },
+  {
+   "uf_code": 43,
+   "year": 2012,
+   "planted": 6378001.0,
+   "insured": 651815.0,
+   "coverage": 0.1022
+  },
+  {
+   "uf_code": 43,
+   "year": 2013,
+   "planted": 6820593.0,
+   "insured": 1355951.0,
+   "coverage": 0.1988
+  },
+  {
+   "uf_code": 43,
+   "year": 2014,
+   "planted": 7097535.0,
+   "insured": 1493326.0,
+   "coverage": 0.2104
+  },
+  {
+   "uf_code": 43,
+   "year": 2015,
+   "planted": 7001258.0,
+   "insured": 458382.0,
+   "coverage": 0.06547
+  },
+  {
+   "uf_code": 43,
+   "year": 2016,
+   "planted": 6983639.0,
+   "insured": 668772.2,
+   "coverage": 0.09576
+  },
+  {
+   "uf_code": 43,
+   "year": 2017,
+   "planted": 7064644.0,
+   "insured": 682320.28,
+   "coverage": 0.09658
+  },
+  {
+   "uf_code": 43,
+   "year": 2018,
+   "planted": 7124802.0,
+   "insured": 503245.18,
+   "coverage": 0.07063
+  },
+  {
+   "uf_code": 43,
+   "year": 2019,
+   "planted": 7367544.0,
+   "insured": 753039.12,
+   "coverage": 0.10221
+  },
+  {
+   "uf_code": 43,
+   "year": 2020,
+   "planted": 7701276.0,
+   "insured": 2119409.13,
+   "coverage": 0.2752
+  },
+  {
+   "uf_code": 43,
+   "year": 2021,
+   "planted": 8119740.0,
+   "insured": 2043709.23,
+   "coverage": 0.2517
+  },
+  {
+   "uf_code": 43,
+   "year": 2022,
+   "planted": 8704380.0,
+   "insured": 1141600.86,
+   "coverage": 0.13115
+  },
+  {
+   "uf_code": 43,
+   "year": 2023,
+   "planted": 8970543.0,
+   "insured": 761831.67,
+   "coverage": 0.08493
+  },
+  {
+   "uf_code": 43,
+   "year": 2024,
+   "planted": 8849326.0,
+   "insured": 892048.12,
+   "coverage": 0.1008
+  },
+  {
+   "uf_code": 50,
+   "year": 2000,
+   "planted": 1685312.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 50,
+   "year": 2001,
+   "planted": 1675453.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 50,
+   "year": 2002,
+   "planted": 1779658.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 50,
+   "year": 2003,
+   "planted": 2211993.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 50,
+   "year": 2004,
+   "planted": 2586308.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 50,
+   "year": 2005,
+   "planted": 2700757.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 50,
+   "year": 2006,
+   "planted": 2605001.0,
+   "insured": 156112.0,
+   "coverage": 0.05993
+  },
+  {
+   "uf_code": 50,
+   "year": 2007,
+   "planted": 2614220.0,
+   "insured": 182328.0,
+   "coverage": 0.06974
+  },
+  {
+   "uf_code": 50,
+   "year": 2008,
+   "planted": 2765893.0,
+   "insured": 306130.0,
+   "coverage": 0.11068
+  },
+  {
+   "uf_code": 50,
+   "year": 2009,
+   "planted": 2698602.0,
+   "insured": 575084.0,
+   "coverage": 0.2131
+  },
+  {
+   "uf_code": 50,
+   "year": 2010,
+   "planted": 2645919.0,
+   "insured": 508478.0,
+   "coverage": 0.19217
+  },
+  {
+   "uf_code": 50,
+   "year": 2011,
+   "planted": 2794834.0,
+   "insured": 542857.0,
+   "coverage": 0.19424
+  },
+  {
+   "uf_code": 50,
+   "year": 2012,
+   "planted": 3074164.0,
+   "insured": 663195.0,
+   "coverage": 0.21573
+  },
+  {
+   "uf_code": 50,
+   "year": 2013,
+   "planted": 3540845.0,
+   "insured": 998012.0,
+   "coverage": 0.28186
+  },
+  {
+   "uf_code": 50,
+   "year": 2014,
+   "planted": 3767058.0,
+   "insured": 862877.0,
+   "coverage": 0.22906
+  },
+  {
+   "uf_code": 50,
+   "year": 2015,
+   "planted": 4049888.0,
+   "insured": 217385.0,
+   "coverage": 0.05368
+  },
+  {
+   "uf_code": 50,
+   "year": 2016,
+   "planted": 4155522.0,
+   "insured": 468168.33,
+   "coverage": 0.11266
+  },
+  {
+   "uf_code": 50,
+   "year": 2017,
+   "planted": 4476260.0,
+   "insured": 420990.46,
+   "coverage": 0.09405
+  },
+  {
+   "uf_code": 50,
+   "year": 2018,
+   "planted": 4641397.0,
+   "insured": 550256.48,
+   "coverage": 0.11855
+  },
+  {
+   "uf_code": 50,
+   "year": 2019,
+   "planted": 4892892.0,
+   "insured": 842941.52,
+   "coverage": 0.17228
+  },
+  {
+   "uf_code": 50,
+   "year": 2020,
+   "planted": 5129580.0,
+   "insured": 1328429.53,
+   "coverage": 0.25897
+  },
+  {
+   "uf_code": 50,
+   "year": 2021,
+   "planted": 5561117.0,
+   "insured": 1389402.84,
+   "coverage": 0.24984
+  },
+  {
+   "uf_code": 50,
+   "year": 2022,
+   "planted": 6104432.0,
+   "insured": 725763.79,
+   "coverage": 0.11889
+  },
+  {
+   "uf_code": 50,
+   "year": 2023,
+   "planted": 6329254.0,
+   "insured": 555467.25,
+   "coverage": 0.08776
+  },
+  {
+   "uf_code": 50,
+   "year": 2024,
+   "planted": 6304536.0,
+   "insured": 736455.23,
+   "coverage": 0.11681
+  },
+  {
+   "uf_code": 51,
+   "year": 2000,
+   "planted": 3470230.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 51,
+   "year": 2001,
+   "planted": 3661993.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 51,
+   "year": 2002,
+   "planted": 4543556.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 51,
+   "year": 2003,
+   "planted": 5298531.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 51,
+   "year": 2004,
+   "planted": 6222713.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 51,
+   "year": 2005,
+   "planted": 7195965.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 51,
+   "year": 2006,
+   "planted": 6903341.0,
+   "insured": 276864.0,
+   "coverage": 0.04011
+  },
+  {
+   "uf_code": 51,
+   "year": 2007,
+   "planted": 6726210.0,
+   "insured": 243775.0,
+   "coverage": 0.03624
+  },
+  {
+   "uf_code": 51,
+   "year": 2008,
+   "planted": 7491901.0,
+   "insured": 358643.0,
+   "coverage": 0.04787
+  },
+  {
+   "uf_code": 51,
+   "year": 2009,
+   "planted": 7496938.0,
+   "insured": 483998.0,
+   "coverage": 0.06456
+  },
+  {
+   "uf_code": 51,
+   "year": 2010,
+   "planted": 8241516.0,
+   "insured": 401443.0,
+   "coverage": 0.04871
+  },
+  {
+   "uf_code": 51,
+   "year": 2011,
+   "planted": 8378732.0,
+   "insured": 175296.0,
+   "coverage": 0.02092
+  },
+  {
+   "uf_code": 51,
+   "year": 2012,
+   "planted": 9721523.0,
+   "insured": 199179.0,
+   "coverage": 0.02049
+  },
+  {
+   "uf_code": 51,
+   "year": 2013,
+   "planted": 11348606.0,
+   "insured": 680654.0,
+   "coverage": 0.05998
+  },
+  {
+   "uf_code": 51,
+   "year": 2014,
+   "planted": 11978258.0,
+   "insured": 762765.0,
+   "coverage": 0.06368
+  },
+  {
+   "uf_code": 51,
+   "year": 2015,
+   "planted": 12554289.0,
+   "insured": 51126.0,
+   "coverage": 0.00407
+  },
+  {
+   "uf_code": 51,
+   "year": 2016,
+   "planted": 13048131.0,
+   "insured": 615510.88,
+   "coverage": 0.04717
+  },
+  {
+   "uf_code": 51,
+   "year": 2017,
+   "planted": 14072139.0,
+   "insured": 398702.79,
+   "coverage": 0.02833
+  },
+  {
+   "uf_code": 51,
+   "year": 2018,
+   "planted": 13856395.0,
+   "insured": 443659.77,
+   "coverage": 0.03202
+  },
+  {
+   "uf_code": 51,
+   "year": 2019,
+   "planted": 14750662.0,
+   "insured": 605380.01,
+   "coverage": 0.04104
+  },
+  {
+   "uf_code": 51,
+   "year": 2020,
+   "planted": 15308411.0,
+   "insured": 1045086.88,
+   "coverage": 0.06827
+  },
+  {
+   "uf_code": 51,
+   "year": 2021,
+   "planted": 16174817.0,
+   "insured": 854476.03,
+   "coverage": 0.05283
+  },
+  {
+   "uf_code": 51,
+   "year": 2022,
+   "planted": 17342193.0,
+   "insured": 287556.56,
+   "coverage": 0.01658
+  },
+  {
+   "uf_code": 51,
+   "year": 2023,
+   "planted": 19411381.0,
+   "insured": 294259.82,
+   "coverage": 0.01516
+  },
+  {
+   "uf_code": 51,
+   "year": 2024,
+   "planted": 19462662.0,
+   "insured": 415505.7,
+   "coverage": 0.02135
+  },
+  {
+   "uf_code": 52,
+   "year": 2000,
+   "planted": 2343157.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 52,
+   "year": 2001,
+   "planted": 2467181.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 52,
+   "year": 2002,
+   "planted": 2665357.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 52,
+   "year": 2003,
+   "planted": 2909377.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 52,
+   "year": 2004,
+   "planted": 3310250.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 52,
+   "year": 2005,
+   "planted": 3290919.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 52,
+   "year": 2006,
+   "planted": 3202178.0,
+   "insured": 16152.0,
+   "coverage": 0.00504
+  },
+  {
+   "uf_code": 52,
+   "year": 2007,
+   "planted": 3011536.0,
+   "insured": 290273.0,
+   "coverage": 0.09639
+  },
+  {
+   "uf_code": 52,
+   "year": 2008,
+   "planted": 3105381.0,
+   "insured": 625908.0,
+   "coverage": 0.20156
+  },
+  {
+   "uf_code": 52,
+   "year": 2009,
+   "planted": 3244576.0,
+   "insured": 681435.0,
+   "coverage": 0.21002
+  },
+  {
+   "uf_code": 52,
+   "year": 2010,
+   "planted": 3319725.0,
+   "insured": 620324.0,
+   "coverage": 0.18686
+  },
+  {
+   "uf_code": 52,
+   "year": 2011,
+   "planted": 3536015.0,
+   "insured": 290858.0,
+   "coverage": 0.08226
+  },
+  {
+   "uf_code": 52,
+   "year": 2012,
+   "planted": 3900830.0,
+   "insured": 302248.0,
+   "coverage": 0.07748
+  },
+  {
+   "uf_code": 52,
+   "year": 2013,
+   "planted": 4182013.0,
+   "insured": 746515.0,
+   "coverage": 0.17851
+  },
+  {
+   "uf_code": 52,
+   "year": 2014,
+   "planted": 4590014.0,
+   "insured": 889175.0,
+   "coverage": 0.19372
+  },
+  {
+   "uf_code": 52,
+   "year": 2015,
+   "planted": 4681410.0,
+   "insured": 86323.0,
+   "coverage": 0.01844
+  },
+  {
+   "uf_code": 52,
+   "year": 2016,
+   "planted": 4909838.0,
+   "insured": 633612.64,
+   "coverage": 0.12905
+  },
+  {
+   "uf_code": 52,
+   "year": 2017,
+   "planted": 4978693.0,
+   "insured": 485671.95,
+   "coverage": 0.09755
+  },
+  {
+   "uf_code": 52,
+   "year": 2018,
+   "planted": 4835426.0,
+   "insured": 524170.34,
+   "coverage": 0.1084
+  },
+  {
+   "uf_code": 52,
+   "year": 2019,
+   "planted": 5099352.0,
+   "insured": 724274.53,
+   "coverage": 0.14203
+  },
+  {
+   "uf_code": 52,
+   "year": 2020,
+   "planted": 5337360.0,
+   "insured": 1656756.42,
+   "coverage": 0.31041
+  },
+  {
+   "uf_code": 52,
+   "year": 2021,
+   "planted": 5760215.0,
+   "insured": 1509158.37,
+   "coverage": 0.262
+  },
+  {
+   "uf_code": 52,
+   "year": 2022,
+   "planted": 6086457.0,
+   "insured": 650216.6,
+   "coverage": 0.10683
+  },
+  {
+   "uf_code": 52,
+   "year": 2023,
+   "planted": 6772223.0,
+   "insured": 661033.89,
+   "coverage": 0.09761
+  },
+  {
+   "uf_code": 52,
+   "year": 2024,
+   "planted": 7103075.0,
+   "insured": 866923.86,
+   "coverage": 0.12205
+  },
+  {
+   "uf_code": 53,
+   "year": 2000,
+   "planted": 61215.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 53,
+   "year": 2001,
+   "planted": 64136.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 53,
+   "year": 2002,
+   "planted": 65385.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 53,
+   "year": 2003,
+   "planted": 76110.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 53,
+   "year": 2004,
+   "planted": 85643.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 53,
+   "year": 2005,
+   "planted": 96853.0,
+   "insured": 0.0,
+   "coverage": 0.0
+  },
+  {
+   "uf_code": 53,
+   "year": 2006,
+   "planted": 94957.0,
+   "insured": 7026.0,
+   "coverage": 0.07399
+  },
+  {
+   "uf_code": 53,
+   "year": 2007,
+   "planted": 96725.0,
+   "insured": 14047.0,
+   "coverage": 0.14523
+  },
+  {
+   "uf_code": 53,
+   "year": 2008,
+   "planted": 100078.0,
+   "insured": 23106.0,
+   "coverage": 0.23088
+  },
+  {
+   "uf_code": 53,
+   "year": 2009,
+   "planted": 92796.0,
+   "insured": 23373.0,
+   "coverage": 0.25188
+  },
+  {
+   "uf_code": 53,
+   "year": 2010,
+   "planted": 89589.0,
+   "insured": 18100.0,
+   "coverage": 0.20203
+  },
+  {
+   "uf_code": 53,
+   "year": 2011,
+   "planted": 89211.0,
+   "insured": 9117.0,
+   "coverage": 0.1022
+  },
+  {
+   "uf_code": 53,
+   "year": 2012,
+   "planted": 105331.0,
+   "insured": 9329.0,
+   "coverage": 0.08857
+  },
+  {
+   "uf_code": 53,
+   "year": 2013,
+   "planted": 106418.0,
+   "insured": 15576.0,
+   "coverage": 0.14637
+  },
+  {
+   "uf_code": 53,
+   "year": 2014,
+   "planted": 144706.0,
+   "insured": 20326.0,
+   "coverage": 0.14046
+  },
+  {
+   "uf_code": 53,
+   "year": 2015,
+   "planted": 135684.0,
+   "insured": 3489.0,
+   "coverage": 0.02571
+  },
+  {
+   "uf_code": 53,
+   "year": 2016,
+   "planted": 141458.0,
+   "insured": 8507.03,
+   "coverage": 0.06014
+  },
+  {
+   "uf_code": 53,
+   "year": 2017,
+   "planted": 136417.0,
+   "insured": 4953.5,
+   "coverage": 0.03631
+  },
+  {
+   "uf_code": 53,
+   "year": 2018,
+   "planted": 137000.0,
+   "insured": 7088.99,
+   "coverage": 0.05174
+  },
+  {
+   "uf_code": 53,
+   "year": 2019,
+   "planted": 141950.0,
+   "insured": 7892.06,
+   "coverage": 0.0556
+  },
+  {
+   "uf_code": 53,
+   "year": 2020,
+   "planted": 138200.0,
+   "insured": 13953.28,
+   "coverage": 0.10096
+  },
+  {
+   "uf_code": 53,
+   "year": 2021,
+   "planted": 143000.0,
+   "insured": 11009.38,
+   "coverage": 0.07699
+  },
+  {
+   "uf_code": 53,
+   "year": 2022,
+   "planted": 147500.0,
+   "insured": 1146.51,
+   "coverage": 0.00777
+  },
+  {
+   "uf_code": 53,
+   "year": 2023,
+   "planted": 143700.0,
+   "insured": 2523.48,
+   "coverage": 0.01756
+  },
+  {
+   "uf_code": 53,
+   "year": 2024,
+   "planted": 143300.0,
+   "insured": 3755.08,
+   "coverage": 0.0262
+  }
+ ],
+ "cohorts": {
+  "g": {
+   "0": 853,
+   "2006": 378,
+   "2007": 236,
+   "2008": 358,
+   "2009": 134,
+   "2010": 47,
+   "2011": 73,
+   "2012": 48,
+   "2013": 105,
+   "2014": 95,
+   "2015": 6,
+   "2016": 35,
+   "2017": 17,
+   "2018": 18,
+   "2019": 40,
+   "2020": 188,
+   "2021": 78,
+   "2022": 14,
+   "2023": 14,
+   "2024": 17
+  },
+  "g1": {
+   "0": 724,
+   "2006": 526,
+   "2007": 316,
+   "2008": 448,
+   "2009": 77,
+   "2010": 44,
+   "2011": 66,
+   "2012": 40,
+   "2013": 93,
+   "2014": 62,
+   "2015": 10,
+   "2016": 35,
+   "2017": 24,
+   "2018": 24,
+   "2019": 54,
+   "2020": 121,
+   "2021": 45,
+   "2022": 20,
+   "2023": 5,
+   "2024": 20
+  },
+  "g10": {
+   "0": 1066,
+   "2006": 272,
+   "2007": 158,
+   "2008": 308,
+   "2009": 129,
+   "2010": 47,
+   "2011": 77,
+   "2012": 57,
+   "2013": 126,
+   "2014": 98,
+   "2015": 6,
+   "2016": 24,
+   "2017": 18,
+   "2018": 18,
+   "2019": 41,
+   "2020": 180,
+   "2021": 80,
+   "2022": 14,
+   "2023": 8,
+   "2024": 27
+  }
+ },
+ "n_sample": 2754,
+ "n_all": 5489,
+ "python_unconditional": {
+  "log_planted": {
+   "event_study": [
+    {
+     "e": -23,
+     "att": -0.05545,
+     "groups": 1.0,
+     "units": 16.0
+    },
+    {
+     "e": -22,
+     "att": -0.02148,
+     "groups": 2.0,
+     "units": 29.0
+    },
+    {
+     "e": -21,
+     "att": -0.00608,
+     "groups": 3.0,
+     "units": 42.0
+    },
+    {
+     "e": -20,
+     "att": 0.03642,
+     "groups": 4.0,
+     "units": 113.0
+    },
+    {
+     "e": -19,
+     "att": 0.03314,
+     "groups": 5.0,
+     "units": 292.0
+    },
+    {
+     "e": -18,
+     "att": -0.01706,
+     "groups": 6.0,
+     "units": 329.0
+    },
+    {
+     "e": -17,
+     "att": 0.00952,
+     "groups": 7.0,
+     "units": 343.0
+    },
+    {
+     "e": -16,
+     "att": 0.0175,
+     "groups": 8.0,
+     "units": 356.0
+    },
+    {
+     "e": -15,
+     "att": -0.00413,
+     "groups": 9.0,
+     "units": 389.0
+    },
+    {
+     "e": -14,
+     "att": -0.02738,
+     "groups": 10.0,
+     "units": 395.0
+    },
+    {
+     "e": -13,
+     "att": -0.0195,
+     "groups": 11.0,
+     "units": 488.0
+    },
+    {
+     "e": -12,
+     "att": 0.02181,
+     "groups": 12.0,
+     "units": 586.0
+    },
+    {
+     "e": -11,
+     "att": 0.02234,
+     "groups": 13.0,
+     "units": 631.0
+    },
+    {
+     "e": -10,
+     "att": 0.01827,
+     "groups": 14.0,
+     "units": 702.0
+    },
+    {
+     "e": -9,
+     "att": -0.00706,
+     "groups": 15.0,
+     "units": 744.0
+    },
+    {
+     "e": -8,
+     "att": 0.09875,
+     "groups": 16.0,
+     "units": 873.0
+    },
+    {
+     "e": -7,
+     "att": 0.05993,
+     "groups": 17.0,
+     "units": 1220.0
+    },
+    {
+     "e": -6,
+     "att": 0.03258,
+     "groups": 18.0,
+     "units": 1444.0
+    },
+    {
+     "e": -5,
+     "att": 0.05855,
+     "groups": 19.0,
+     "units": 1815.0
+    },
+    {
+     "e": -4,
+     "att": 0.05835,
+     "groups": 19.0,
+     "units": 1815.0
+    },
+    {
+     "e": -3,
+     "att": 0.08485,
+     "groups": 19.0,
+     "units": 1815.0
+    },
+    {
+     "e": -2,
+     "att": 0.02662,
+     "groups": 19.0,
+     "units": 1815.0
+    },
+    {
+     "e": -1,
+     "att": 0.03293,
+     "groups": 19.0,
+     "units": 1815.0
+    },
+    {
+     "e": 0,
+     "att": -0.02622,
+     "groups": 19.0,
+     "units": 1815.0
+    },
+    {
+     "e": 1,
+     "att": 0.00951,
+     "groups": 18.0,
+     "units": 1799.0
+    },
+    {
+     "e": 2,
+     "att": 0.09476,
+     "groups": 17.0,
+     "units": 1786.0
+    },
+    {
+     "e": 3,
+     "att": 0.13343,
+     "groups": 16.0,
+     "units": 1773.0
+    },
+    {
+     "e": 4,
+     "att": 0.25694,
+     "groups": 15.0,
+     "units": 1702.0
+    },
+    {
+     "e": 5,
+     "att": 0.36232,
+     "groups": 14.0,
+     "units": 1523.0
+    },
+    {
+     "e": 6,
+     "att": 0.48557,
+     "groups": 13.0,
+     "units": 1486.0
+    },
+    {
+     "e": 7,
+     "att": 0.56729,
+     "groups": 12.0,
+     "units": 1472.0
+    },
+    {
+     "e": 8,
+     "att": 0.59637,
+     "groups": 11.0,
+     "units": 1459.0
+    },
+    {
+     "e": 9,
+     "att": 0.68382,
+     "groups": 10.0,
+     "units": 1426.0
+    },
+    {
+     "e": 10,
+     "att": 0.76436,
+     "groups": 9.0,
+     "units": 1420.0
+    },
+    {
+     "e": 11,
+     "att": 0.87033,
+     "groups": 8.0,
+     "units": 1327.0
+    },
+    {
+     "e": 12,
+     "att": 0.92706,
+     "groups": 7.0,
+     "units": 1229.0
+    },
+    {
+     "e": 13,
+     "att": 0.97693,
+     "groups": 6.0,
+     "units": 1184.0
+    },
+    {
+     "e": 14,
+     "att": 1.01369,
+     "groups": 5.0,
+     "units": 1113.0
+    },
+    {
+     "e": 15,
+     "att": 1.02818,
+     "groups": 4.0,
+     "units": 1071.0
+    },
+    {
+     "e": 16,
+     "att": 1.07134,
+     "groups": 3.0,
+     "units": 942.0
+    },
+    {
+     "e": 17,
+     "att": 1.02277,
+     "groups": 2.0,
+     "units": 595.0
+    },
+    {
+     "e": 18,
+     "att": 0.90789,
+     "groups": 1.0,
+     "units": 371.0
+    }
+   ],
+   "twfe": 0.42782,
+   "n": 2560
+  },
+  "log_value": {
+   "event_study": [
+    {
+     "e": -23,
+     "att": 0.42942,
+     "groups": 1.0,
+     "units": 15.0
+    },
+    {
+     "e": -22,
+     "att": 0.12189,
+     "groups": 2.0,
+     "units": 27.0
+    },
+    {
+     "e": -21,
+     "att": -0.17336,
+     "groups": 3.0,
+     "units": 36.0
+    },
+    {
+     "e": -20,
+     "att": 0.37173,
+     "groups": 4.0,
+     "units": 102.0
+    },
+    {
+     "e": -19,
+     "att": 0.21337,
+     "groups": 5.0,
+     "units": 273.0
+    },
+    {
+     "e": -18,
+     "att": -0.17367,
+     "groups": 6.0,
+     "units": 307.0
+    },
+    {
+     "e": -17,
+     "att": 0.01412,
+     "groups": 7.0,
+     "units": 320.0
+    },
+    {
+     "e": -16,
+     "att": -0.01195,
+     "groups": 8.0,
+     "units": 333.0
+    },
+    {
+     "e": -15,
+     "att": -0.14306,
+     "groups": 9.0,
+     "units": 366.0
+    },
+    {
+     "e": -14,
+     "att": 0.08024,
+     "groups": 10.0,
+     "units": 372.0
+    },
+    {
+     "e": -13,
+     "att": 0.16978,
+     "groups": 11.0,
+     "units": 465.0
+    },
+    {
+     "e": -12,
+     "att": 0.0208,
+     "groups": 12.0,
+     "units": 563.0
+    },
+    {
+     "e": -11,
+     "att": 0.09063,
+     "groups": 13.0,
+     "units": 608.0
+    },
+    {
+     "e": -10,
+     "att": 0.10119,
+     "groups": 14.0,
+     "units": 679.0
+    },
+    {
+     "e": -9,
+     "att": -0.00452,
+     "groups": 15.0,
+     "units": 721.0
+    },
+    {
+     "e": -8,
+     "att": 0.13741,
+     "groups": 16.0,
+     "units": 849.0
+    },
+    {
+     "e": -7,
+     "att": 0.20202,
+     "groups": 17.0,
+     "units": 1196.0
+    },
+    {
+     "e": -6,
+     "att": 0.02474,
+     "groups": 18.0,
+     "units": 1420.0
+    },
+    {
+     "e": -5,
+     "att": 0.2419,
+     "groups": 19.0,
+     "units": 1791.0
+    },
+    {
+     "e": -4,
+     "att": 0.04816,
+     "groups": 19.0,
+     "units": 1791.0
+    },
+    {
+     "e": -3,
+     "att": -0.02198,
+     "groups": 19.0,
+     "units": 1791.0
+    },
+    {
+     "e": -2,
+     "att": 0.09165,
+     "groups": 19.0,
+     "units": 1791.0
+    },
+    {
+     "e": -1,
+     "att": 0.02008,
+     "groups": 19.0,
+     "units": 1791.0
+    },
+    {
+     "e": 0,
+     "att": -0.08413,
+     "groups": 19.0,
+     "units": 1791.0
+    },
+    {
+     "e": 1,
+     "att": 0.08428,
+     "groups": 18.0,
+     "units": 1776.0
+    },
+    {
+     "e": 2,
+     "att": 0.2068,
+     "groups": 17.0,
+     "units": 1764.0
+    },
+    {
+     "e": 3,
+     "att": 0.22775,
+     "groups": 16.0,
+     "units": 1755.0
+    },
+    {
+     "e": 4,
+     "att": 0.47945,
+     "groups": 15.0,
+     "units": 1689.0
+    },
+    {
+     "e": 5,
+     "att": 0.58304,
+     "groups": 14.0,
+     "units": 1518.0
+    },
+    {
+     "e": 6,
+     "att": 0.7818,
+     "groups": 13.0,
+     "units": 1484.0
+    },
+    {
+     "e": 7,
+     "att": 0.85227,
+     "groups": 12.0,
+     "units": 1471.0
+    },
+    {
+     "e": 8,
+     "att": 0.88085,
+     "groups": 11.0,
+     "units": 1458.0
+    },
+    {
+     "e": 9,
+     "att": 0.98882,
+     "groups": 10.0,
+     "units": 1425.0
+    },
+    {
+     "e": 10,
+     "att": 1.00484,
+     "groups": 9.0,
+     "units": 1419.0
+    },
+    {
+     "e": 11,
+     "att": 1.01228,
+     "groups": 8.0,
+     "units": 1326.0
+    },
+    {
+     "e": 12,
+     "att": 1.05978,
+     "groups": 7.0,
+     "units": 1228.0
+    },
+    {
+     "e": 13,
+     "att": 1.13893,
+     "groups": 6.0,
+     "units": 1183.0
+    },
+    {
+     "e": 14,
+     "att": 1.20163,
+     "groups": 5.0,
+     "units": 1112.0
+    },
+    {
+     "e": 15,
+     "att": 1.19644,
+     "groups": 4.0,
+     "units": 1070.0
+    },
+    {
+     "e": 16,
+     "att": 1.14513,
+     "groups": 3.0,
+     "units": 942.0
+    },
+    {
+     "e": 17,
+     "att": 1.25247,
+     "groups": 2.0,
+     "units": 595.0
+    },
+    {
+     "e": 18,
+     "att": 0.86512,
+     "groups": 1.0,
+     "units": 371.0
+    }
+   ],
+   "twfe": 0.49977,
+   "n": 2366
+  },
+  "soy_yield": {
+   "event_study": [
+    {
+     "e": -23,
+     "att": 506.58974,
+     "groups": 1.0,
+     "units": 3.0
+    },
+    {
+     "e": -22,
+     "att": 308.16731,
+     "groups": 2.0,
+     "units": 10.0
+    },
+    {
+     "e": -21,
+     "att": -275.21853,
+     "groups": 3.0,
+     "units": 11.0
+    },
+    {
+     "e": -20,
+     "att": 227.86699,
+     "groups": 4.0,
+     "units": 36.0
+    },
+    {
+     "e": -19,
+     "att": 85.04241,
+     "groups": 5.0,
+     "units": 117.0
+    },
+    {
+     "e": -18,
+     "att": -134.51338,
+     "groups": 6.0,
+     "units": 125.0
+    },
+    {
+     "e": -17,
+     "att": 180.52717,
+     "groups": 7.0,
+     "units": 126.0
+    },
+    {
+     "e": -16,
+     "att": -86.68014,
+     "groups": 8.0,
+     "units": 128.0
+    },
+    {
+     "e": -15,
+     "att": -119.63956,
+     "groups": 9.0,
+     "units": 140.0
+    },
+    {
+     "e": -14,
+     "att": 243.05458,
+     "groups": 10.0,
+     "units": 142.0
+    },
+    {
+     "e": -13,
+     "att": -15.12401,
+     "groups": 11.0,
+     "units": 194.0
+    },
+    {
+     "e": -12,
+     "att": -101.31531,
+     "groups": 12.0,
+     "units": 245.0
+    },
+    {
+     "e": -11,
+     "att": 71.93597,
+     "groups": 13.0,
+     "units": 279.0
+    },
+    {
+     "e": -10,
+     "att": 115.6578,
+     "groups": 14.0,
+     "units": 316.0
+    },
+    {
+     "e": -9,
+     "att": -9.83335,
+     "groups": 15.0,
+     "units": 344.0
+    },
+    {
+     "e": -8,
+     "att": -64.05333,
+     "groups": 16.0,
+     "units": 419.0
+    },
+    {
+     "e": -7,
+     "att": 93.64576,
+     "groups": 17.0,
+     "units": 640.0
+    },
+    {
+     "e": -6,
+     "att": 6.59951,
+     "groups": 18.0,
+     "units": 791.0
+    },
+    {
+     "e": -5,
+     "att": 171.70128,
+     "groups": 19.0,
+     "units": 1127.0
+    },
+    {
+     "e": -4,
+     "att": 63.68936,
+     "groups": 19.0,
+     "units": 1127.0
+    },
+    {
+     "e": -3,
+     "att": -101.76717,
+     "groups": 19.0,
+     "units": 1127.0
+    },
+    {
+     "e": -2,
+     "att": 119.35496,
+     "groups": 19.0,
+     "units": 1127.0
+    },
+    {
+     "e": -1,
+     "att": -62.47497,
+     "groups": 19.0,
+     "units": 1127.0
+    },
+    {
+     "e": 0,
+     "att": -191.81667,
+     "groups": 19.0,
+     "units": 1127.0
+    },
+    {
+     "e": 1,
+     "att": -198.50214,
+     "groups": 18.0,
+     "units": 1124.0
+    },
+    {
+     "e": 2,
+     "att": -244.94637,
+     "groups": 17.0,
+     "units": 1117.0
+    },
+    {
+     "e": 3,
+     "att": -375.74797,
+     "groups": 16.0,
+     "units": 1116.0
+    },
+    {
+     "e": 4,
+     "att": -214.30727,
+     "groups": 15.0,
+     "units": 1091.0
+    },
+    {
+     "e": 5,
+     "att": -239.04907,
+     "groups": 14.0,
+     "units": 1010.0
+    },
+    {
+     "e": 6,
+     "att": -295.59809,
+     "groups": 13.0,
+     "units": 1002.0
+    },
+    {
+     "e": 7,
+     "att": -378.4046,
+     "groups": 12.0,
+     "units": 1001.0
+    },
+    {
+     "e": 8,
+     "att": -526.00524,
+     "groups": 11.0,
+     "units": 999.0
+    },
+    {
+     "e": 9,
+     "att": -399.05117,
+     "groups": 10.0,
+     "units": 987.0
+    },
+    {
+     "e": 10,
+     "att": -424.98206,
+     "groups": 9.0,
+     "units": 985.0
+    },
+    {
+     "e": 11,
+     "att": -406.29524,
+     "groups": 8.0,
+     "units": 933.0
+    },
+    {
+     "e": 12,
+     "att": -383.14172,
+     "groups": 7.0,
+     "units": 882.0
+    },
+    {
+     "e": 13,
+     "att": -440.67174,
+     "groups": 6.0,
+     "units": 848.0
+    },
+    {
+     "e": 14,
+     "att": 74.09921,
+     "groups": 5.0,
+     "units": 811.0
+    },
+    {
+     "e": 15,
+     "att": -270.39601,
+     "groups": 4.0,
+     "units": 783.0
+    },
+    {
+     "e": 16,
+     "att": -340.02396,
+     "groups": 3.0,
+     "units": 708.0
+    },
+    {
+     "e": 17,
+     "att": -204.99498,
+     "groups": 2.0,
+     "units": 487.0
+    },
+    {
+     "e": 18,
+     "att": -1099.38622,
+     "groups": 1.0,
+     "units": 336.0
+    }
+   ],
+   "twfe": -122.10099,
+   "n": 1179
+  }
+ }
+}

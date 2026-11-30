@@ -31,6 +31,19 @@ def test_zero_rain_months_use_the_mixed_distribution():
         assert z0.iloc[0] == pytest.approx(stats.norm.ppf(q / 2 if q > 0 else 1e-6), abs=0.6)
 
 
+def test_constant_rain_does_not_break_the_fit():
+    idx = pd.date_range("1981-01-01", periods=12 * 30, freq="MS")
+    x = pd.Series(50.0, index=idx)
+    s = spi.spi(x, scale=1, calib=("1981", "2010"))
+    assert s.isna().all()  # no variation, no index
+
+
+def test_thom_estimator_matches_gamma_parameters():
+    rng = np.random.default_rng(5)
+    a, b = spi.thom(rng.gamma(3.0, 20.0, 20000))
+    assert a == pytest.approx(3.0, rel=0.05) and b == pytest.approx(20.0, rel=0.05)
+
+
 def test_six_month_scale_accumulates_before_fitting():
     idx = pd.date_range("1981-01-01", periods=12 * 40, freq="MS")
     x = pd.Series(np.full(len(idx), 100.0), index=idx)

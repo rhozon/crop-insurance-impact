@@ -52,10 +52,22 @@ def cru(root: Path) -> None:
     download(CRU, root / "raw" / "cru" / "cru_ts4.09.1901.2024.pre.dat.nc.gz")
 
 
+def pam(root: Path) -> None:
+    from cix import pam as P
+
+    P.fetch(root / "raw" / "pam").to_parquet(root / "work" / "pam.parquet")
+
+
+def ibge(root: Path) -> None:
+    from cix import geo
+
+    geo.fetch(root / "work" / "centroids.parquet")
+
+
 if __name__ == "__main__":
     root = Path(sys.argv[1]).expanduser()
     what = sys.argv[2] if len(sys.argv) > 2 else "all"
-    if what in ("psr", "all"):
-        psr(root)
-    if what in ("cru", "all"):
-        cru(root)
+    (root / "work").mkdir(parents=True, exist_ok=True)
+    for name, fn in (("psr", psr), ("pam", pam), ("ibge", ibge), ("cru", cru)):
+        if what in (name, "all"):
+            fn(root)

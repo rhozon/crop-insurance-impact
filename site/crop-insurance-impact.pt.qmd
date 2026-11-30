@@ -7,11 +7,11 @@ lang: pt-BR
 ---
 
 ::: {.rh-section}
-<div class="rh-kicker">Estudo de Caso __NUM__ · No ar, __DATE_PT__</div>
+<div class="rh-kicker">Estudo de Caso 24 · No ar, 30 de novembro de 2026</div>
 # Seguro Rural Subvencionado no Brasil: Lavouras, Seca e o que os Estimadores Dizem
 
 <p style="font-family:'IBM Plex Mono',monospace; font-size:.8rem; letter-spacing:.02em;">
-Avaliação de impacto · Diferenças em diferenças escalonadas · Callaway-Sant'Anna · Sun-Abraham · Goodman-Bacon · HonestDiD · Índice de seca (SPI) · Cálculo de poder · SQL no DuckDB · R · Python · JavaScript · __TESTS__ testes
+Avaliação de impacto · Diferenças em diferenças escalonadas · Callaway-Sant'Anna · Sun-Abraham · Goodman-Bacon · HonestDiD · Índice de seca (SPI) · Cálculo de poder · SQL no DuckDB · R · Python · JavaScript · 40 testes
 </p>
 :::
 
@@ -39,7 +39,7 @@ as mesmas praças pelo lado da venda.
 Todos públicos, baixados por um script, sem conta:
 
 * **O seguro:** todas as apólices subvencionadas de 2006 a 2025, dos dados abertos do MAPA (SISSER, CC BY):
-  __POLICIES__ apólices com município, cultura, área, valor segurado, prêmio, subvenção e a indenização
+  1.710.869 apólices com município, cultura, área, valor segurado, prêmio, subvenção e a indenização
   paga com a causa principal (seca, granizo, geada, chuva excessiva). Os arquivos trazem o nome e um
   documento mascarado de cada produtor; o leitor soma as apólices por município, ano e cultura durante o
   download e nunca grava em disco uma linha com uma pessoa.
@@ -49,10 +49,10 @@ Todos públicos, baixados por um script, sem conta:
   Anglia, Open Government Licence; Harris et al., 2020), transformada num Índice Padronizado de
   Precipitação de seis meses (Guttman, 1999) no centróide de cada município, da malha municipal do IBGE.
 
-A amostra são os __SAMPLE_PT__ municípios que plantaram em média pelo menos 1.000 hectares de grãos em
+A amostra são os 2.754 municípios que plantaram em média pelo menos 1.000 hectares de grãos em
 2000-2005, antes do programa. Um município adota o seguro no primeiro ano em que as apólices subvencionadas
 cobrem 5% ou mais da sua área de grãos (1% e 10% aparecem como alternativas). A cobertura subiu e desceu
-com o orçamento do programa (__COV_PATH_PT__), então o efeito medido é o de entrar no programa pela
+com o orçamento do programa (4% da área de grãos em 2006, 20% em 2020 e 2021, 9% em 2024), então o efeito medido é o de entrar no programa pela
 primeira vez, não o de uma cobertura constante.
 :::
 
@@ -65,11 +65,11 @@ efeito sumir; leia como seca e cobertura interagem; e dimensione a sua própria 
 poder.
 
 ```{=html}
-<link rel="stylesheet" href="../../assets/case__NUM__/sim.css?v=1">
-<div id="cix-app" data-src="../../assets/case__NUM__/data.json?v=1"></div>
+<link rel="stylesheet" href="../../assets/case24/sim.css?v=1">
+<div id="cix-app" data-src="../../assets/case24/data.json?v=1"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
-<script src="../../assets/case__NUM__/core.js?v=1"></script>
-<script src="../../assets/case__NUM__/sim.js?v=1"></script>
+<script src="../../assets/case24/core.js?v=1"></script>
+<script src="../../assets/case24/sim.js?v=1"></script>
 ```
 :::
 
@@ -97,10 +97,12 @@ um teste confere que ele dá os mesmos efeitos por coorte e ano que o pacote do 
 
 **Tendências paralelas, testadas e forçadas.** Os anos antes da adoção mostram se municípios segurados e
 controles já se afastavam; um pré-teste pode deixar passar violações (Roth, 2022), então os limites de
-Rambachan e Roth (2023) mostram até que tamanho de violação depois da adoção, como múltiplo da maior vista
-antes, o efeito sobrevive.
+Rambachan e Roth (2023) mostram até que tamanho de violação depois da adoção, como múltiplo da maior vista antes, o efeito sobrevive; a versão de suavidade deixa a tendência anterior à adoção seguir em
+linha reta. Como segunda verificação, os estimadores também rodam em cada desfecho descontada a tendência
+linear do próprio município em 2000-2005.
 
-**Seca e resiliência.** Um ano de seca é aquele com SPI-6 de fevereiro abaixo de -1. A variação da área de
+**Seca e resiliência.** Um ano de seca é aquele com SPI-6 de fevereiro abaixo de -1, no Sul, Sudeste e Centro-Oeste, onde essa
+janela é a safra de verão (no Norte e no Nordeste ela mediria a estação seca). A variação da área de
 grãos na safra seguinte é regredida na seca, na cobertura do ano anterior e no produto das duas, com
 efeitos fixos de município e de estado por ano e erros agrupados por município; uma versão por faixa de
 cobertura mostra o formato. As indenizações por hectare nos anos de seca mostram quanto da perda o seguro
@@ -114,7 +116,47 @@ quando um programa vai ser avaliado.
 ::: {.rh-section}
 ## Resultado
 
-__RESULT__
+**A estimativa ingênua diz que o seguro aumentou a área de grãos pela metade. Não aumentou.** Uma regressão
+com efeitos fixos de município e de ano diz que adotar o seguro elevou a área de grãos em 53%. A
+decomposição de Goodman-Bacon mostra do que essa média é feita: 55% do peso em municípios segurados contra
+nunca segurados (uma estimativa de +97%), 23% em quem adotou antes contra quem adotou depois e 22% em
+comparações "proibidas", que usam municípios já segurados como controle (-11%). Os estimadores feitos para
+adoção escalonada dão números menores: +22% por Callaway e Sant'Anna contra municípios ainda não tratados,
+indo de -3% no ano da adoção a +34% dez anos depois.
+
+**Só que quem adotou já crescia mais rápido.** Nos seis anos antes da adoção, os municípios segurados
+cresceram um pouco mais que os controles em cinco deles (até 3,5% num ano, cerca de 6% no total), e o
+teste conjunto de ausência de tendência prévia é rejeitado (p < 0,001). O seguro chegou primeiro onde a soja avançava.
+Descontada a tendência de 2000-2005 de cada município, o efeito sobre a área de grãos é zero (-0,4%, erro
+padrão de 8,8%), e o efeito sobre o valor da produção também (-10%, erro padrão de 14%). Os limites de
+Rambachan e Roth para a média dos três primeiros anos depois da adoção incluem zero mesmo se a tendência
+paralela valer exatamente (de -18% a +29%). Não há evidência de que a subvenção tenha acrescentado área de
+grãos além de uma expansão que já estava em curso.
+
+**A produtividade da soja caiu onde o seguro chegou, e isso resiste aos testes.** Contra os municípios ainda
+não tratados, a produtividade da soja fica 191 kg por hectare menor depois da adoção (erro padrão de 52),
+cerca de 7% da média de 2.770 kg. A queda resiste a deixar a tendência anterior à adoção seguir em linha
+reta (limites de suavidade de -491 a -72 kg nos três primeiros anos), mas não a violações com a metade do
+tamanho da maior vista antes da adoção, e contra os nunca tratados ela é menor e não significativa (-71
+kg, erro padrão de 62). Produtividade menor combina com as duas histórias da literatura: o produtor
+segurado plantando em terra mais arriscada e cuidando menos de uma lavoura coberta (Smith e Goodwin,
+1996). Dados municipais não separam as duas.
+
+**O seguro amortece o ano depois de uma seca.** No Sul, Sudeste e Centro-Oeste (1.900 municípios,
+2007-2023), uma seca corta a área de grãos da safra seguinte em 3,7% onde a cobertura do ano anterior era
+menor que 5%. O corte diminui com a cobertura (2,0, 3,6 e 5,7 pontos nas faixas de 5-20%, 20-40% e 40% ou
+mais) e some onde 40% ou mais estava segurado. Num ano de seca a indenização paga foi de R$ 202 por hectare
+plantado nos municípios mais segurados, contra R$ 2,70 nos menos segurados. A seca também derruba o valor
+da produção do ano em 4,3%, sem diferença por cobertura: o seguro não salva a colheita, repõe a renda e
+mantém o produtor plantando. Uma interação linear entre seca e cobertura dá o sinal oposto (p = 0,047),
+puxada por municípios em que a área segurada passa da área plantada, um descasamento entre o ano da
+apólice e o ano da safra; o resultado a ler são as faixas.
+
+**O que um avaliador diria.** O efeito visível do programa é sobre o risco, não sobre o quanto se planta:
+ele mantém o plantio depois de uma seca, enquanto a expansão aparente é a fronteira que já se movia, e a
+produtividade caiu um pouco onde a cobertura chegou. Uma resposta crível sobre a produção pediria dados
+por estabelecimento ou uma regra que tivesse atribuído a subvenção, que os dados abertos não têm; a
+calculadora de poder mostra o que um estudo assim precisaria.
 :::
 
 ::: {.rh-section}
@@ -162,7 +204,7 @@ pytest -v                                                  # Python, e o JavaScr
 cd R/tests && Rscript -e 'testthat::test_dir(".")'
 ```
 
-São **__TESTS__ testes** (__TPY__ em Python, __TR__ em R): o leitor do seguro nunca devolve um campo
+São **40 testes** (38 em Python, 2 em R): o leitor do seguro nunca devolve um campo
 pessoal, o painel e as coortes de adoção em SQL, os efeitos por coorte e ano contra conta feita à mão e
 contra o pacote do R, o viés do TWFE em dado simulado, o SPI contra a sua definição, a fórmula de poder
 contra simulação e a calculadora da página contra o Python. O CI roda todos a cada push.
@@ -173,5 +215,19 @@ contra simulação e a calculadora da página contra o Python. O CI roda todos a
 
 Dados: MAPA, SISSER, Dados do PSR (CC BY); IBGE, Produção Agrícola Municipal (SIDRA 1612) e malha municipal (Fonte: IBGE); University of East Anglia Climatic Research Unit, CRU TS 4.09 (Open Government Licence v3.0).
 
-__REFS__
+- Cai, J. (2016). The Impact of Insurance Provision on Household Production and Financial Decisions. *American Economic Journal: Economic Policy*, 8(2), 44-88. [doi:10.1257/pol.20130371](https://doi.org/10.1257/pol.20130371)
+- Callaway, B. and Sant’Anna, P. H. C. (2021). Difference-in-Differences with multiple time periods. *Journal of Econometrics*, 225(2), 200-230. [doi:10.1016/j.jeconom.2020.12.001](https://doi.org/10.1016/j.jeconom.2020.12.001)
+- de Chaisemartin, C. and D’Haultfœuille, X. (2020). Two-Way Fixed Effects Estimators with Heterogeneous Treatment Effects. *American Economic Review*, 110(9), 2964-2996. [doi:10.1257/aer.20181169](https://doi.org/10.1257/aer.20181169)
+- Goodman-Bacon, A. (2021). Difference-in-differences with variation in treatment timing. *Journal of Econometrics*, 225(2), 254-277. [doi:10.1016/j.jeconom.2021.03.014](https://doi.org/10.1016/j.jeconom.2021.03.014)
+- Guttman, N. B. (1999). Accepting The Standardized Precipitation Index: A Calculation Algorithm. *JAWRA Journal of the American Water Resources Association*, 35(2), 311-322. [doi:10.1111/j.1752-1688.1999.tb03592.x](https://doi.org/10.1111/j.1752-1688.1999.tb03592.x)
+- Harris, I., Osborn, T. J., Jones, P. and Lister, D. (2020). Version 4 of the CRU TS monthly high-resolution gridded multivariate climate dataset. *Scientific Data*, 7(1). [doi:10.1038/s41597-020-0453-3](https://doi.org/10.1038/s41597-020-0453-3)
+- Karlan, D., Osei, R., Osei-Akoto, I. and Udry, C. (2014). Agricultural Decisions after Relaxing Credit and Risk Constraints. *The Quarterly Journal of Economics*, 129(2), 597-652. [doi:10.1093/qje/qju002](https://doi.org/10.1093/qje/qju002)
+- McKenzie, D. (2012). Beyond baseline and follow-up: The case for more T in experiments. *Journal of Development Economics*, 99(2), 210-221. [doi:10.1016/j.jdeveco.2012.01.002](https://doi.org/10.1016/j.jdeveco.2012.01.002)
+- Mobarak, A. M. and Rosenzweig, M. R. (2013). Informal Risk Sharing, Index Insurance, and Risk Taking in Developing Countries. *American Economic Review*, 103(3), 375-380. [doi:10.1257/aer.103.3.375](https://doi.org/10.1257/aer.103.3.375)
+- Ozaki, V. A. (2008). Em busca de um novo paradigma para o seguro rural no Brasil. *Revista de Economia e Sociologia Rural*, 46(1), 97-119. [doi:10.1590/s0103-20032008000100005](https://doi.org/10.1590/s0103-20032008000100005)
+- Rambachan, A. and Roth, J. (2023). A More Credible Approach to Parallel Trends. *Review of Economic Studies*, 90(5), 2555-2591. [doi:10.1093/restud/rdad018](https://doi.org/10.1093/restud/rdad018)
+- Roth, J. (2022). Pretest with Caution: Event-Study Estimates after Testing for Parallel Trends. *American Economic Review: Insights*, 4(3), 305-322. [doi:10.1257/aeri.20210236](https://doi.org/10.1257/aeri.20210236)
+- Sant’Anna, P. H. C. and Zhao, J. (2020). Doubly robust difference-in-differences estimators. *Journal of Econometrics*, 219(1), 101-122. [doi:10.1016/j.jeconom.2020.06.003](https://doi.org/10.1016/j.jeconom.2020.06.003)
+- Smith, V. H. and Goodwin, B. K. (1996). Crop Insurance, Moral Hazard, and Agricultural Chemical Use. *American Journal of Agricultural Economics*, 78(2), 428-438. [doi:10.2307/1243714](https://doi.org/10.2307/1243714)
+- Sun, L. and Abraham, S. (2021). Estimating dynamic treatment effects in event studies with heterogeneous treatment effects. *Journal of Econometrics*, 225(2), 175-199. [doi:10.1016/j.jeconom.2020.09.006](https://doi.org/10.1016/j.jeconom.2020.09.006)
 :::
