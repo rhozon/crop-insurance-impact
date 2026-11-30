@@ -50,6 +50,14 @@ def test_export_unwraps_r_scalars():
     assert out["honest"]["original"] == {"lb": -1.5, "ub": 2.0}
 
 
+def test_export_unwraps_sensitivity_results():
+    from cix import export
+
+    sens = {"g1": {"cohorts": [], "y": {"n": 3, "twfe": {"att": 0.1}, "cs_notyet": {"pretest_p": [[0.2]]}}}}
+    out = export.tidy_sens(sens)
+    assert out["g1"]["y"]["cs_notyet"]["pretest_p"] == 0.2
+
+
 @pytest.mark.parametrize("raw,canon", [("Soja", "soja"), ("Milho 2ª safra", "milho"), ("MILHO", "milho"), ("Trigo", "trigo"),
                                        ("Uva", "outras"), ("Café", "outras"), ("Milho 1ª safra", "milho")])
 def test_crop_names(raw, canon):

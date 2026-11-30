@@ -41,10 +41,11 @@ intermittent and crop-specific, so a clean treatment date could not be set.
 * **Grain area.** TWFE says +53%; 22% of its weight comes from "forbidden" comparisons. Callaway and
   Sant'Anna (not-yet-treated) give +22%, but adopters were already growing faster (pre-trend test p < 0.001);
   net of each municipality's 2000-2005 trend the effect is zero (-0.4%, s.e. 8.8%), and the Rambachan-Roth
-  interval for the first three years includes zero (-18% to +29%).
+  interval for the first three years includes zero (-18% to +29%). The net effect depends on the adoption
+  threshold (+7.7%, s.e. 6.9%, at 10%; +25%, s.e. 8.8%, at 1%): no robust evidence of added area.
 * **Soybean yield.** 191 kg/ha lower after adoption (s.e. 52), about 7%; survives a linear continuation of
-  the pre-trend (-491 to -72 kg/ha) but not larger violations, and is not significant against never-treated
-  controls alone.
+  the pre-trend (-491 to -72 kg/ha) but not larger violations, is not significant against never-treated
+  controls alone, and holds at the 1% and 10% thresholds (-132 and -156 kg/ha).
 * **Drought.** Where coverage was under 5%, a drought cuts next season's grain area by 3.7%; with 40% or more
   insured the cut disappears. Drought-year indemnities: R$ 202 per hectare planted in the most insured
   municipalities against R$ 2.70 in the least.

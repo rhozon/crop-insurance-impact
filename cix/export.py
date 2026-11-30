@@ -50,6 +50,14 @@ def tidy_es(es: dict) -> dict:
     return es
 
 
+def tidy_sens(sens: dict) -> dict:
+    for th, block in sens.items():
+        for y, r in block.items():
+            if isinstance(r, dict) and "cs_notyet" in r:
+                r["cs_notyet"]["pretest_p"] = scalar(r["cs_notyet"].get("pretest_p"))
+    return sens
+
+
 def build(data: Path, results: Path) -> dict:
     j = lambda n: json.loads((results / n).read_text(encoding="utf-8"))
     desc, es, res = j("describe.json"), tidy_es(j("event_study.json")), j("resilience.json")
@@ -61,7 +69,8 @@ def build(data: Path, results: Path) -> dict:
     site = {"notice": NOTICE,
             "meta": {"n_sample": desc["n_sample"], "n_all": desc["n_all"], "years_uf": years, "threshold": 0.05},
             "national": nat, "by_uf": by_uf, "cohorts": desc["cohorts"],
-            "es": es, "resilience": res, "python_check": desc["python_unconditional"]}
+            "es": es, "resilience": res, "python_check": desc["python_unconditional"],
+            "sens": tidy_sens(j("sensitivity.json")) if (results / "sensitivity.json").exists() else {}}
     site = clean(site)
     (results / "site.json").write_text(json.dumps(site, separators=(",", ":"), ensure_ascii=False, allow_nan=False),
                                        encoding="utf-8")

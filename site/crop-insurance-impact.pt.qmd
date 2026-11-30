@@ -130,15 +130,18 @@ teste conjunto de ausência de tendência prévia é rejeitado (p < 0,001). O se
 Descontada a tendência de 2000-2005 de cada município, o efeito sobre a área de grãos é zero (-0,4%, erro
 padrão de 8,8%), e o efeito sobre o valor da produção também (-10%, erro padrão de 14%). Os limites de
 Rambachan e Roth para a média dos três primeiros anos depois da adoção incluem zero mesmo se a tendência
-paralela valer exatamente (de -18% a +29%). Não há evidência de que a subvenção tenha acrescentado área de
-grãos além de uma expansão que já estava em curso.
+paralela valer exatamente (de -18% a +29%). A resposta também depende de como se define a adoção:
+descontada a tendência, o efeito sobre a área é de +7,7% (erro padrão de 6,9%) quando a adoção exige 10% da
+área segurada, mas de +25% (erro padrão de 8,8%) quando basta 1%, e o valor da produção anda junto. Não há
+evidência robusta de que a subvenção tenha acrescentado área de grãos além de uma expansão que já estava
+em curso.
 
 **A produtividade da soja caiu onde o seguro chegou, e isso resiste aos testes.** Contra os municípios ainda
 não tratados, a produtividade da soja fica 191 kg por hectare menor depois da adoção (erro padrão de 52),
 cerca de 7% da média de 2.770 kg. A queda resiste a deixar a tendência anterior à adoção seguir em linha
 reta (limites de suavidade de -491 a -72 kg nos três primeiros anos), mas não a violações com a metade do
-tamanho da maior vista antes da adoção, e contra os nunca tratados ela é menor e não significativa (-71
-kg, erro padrão de 62). Produtividade menor combina com as duas histórias da literatura: o produtor
+tamanho da maior vista antes da adoção, e contra os nunca tratados ela é menor e não significativa (-71 kg, erro padrão de 62). Ela se mantém
+nos outros limiares de adoção: -132 kg (erro padrão de 36) com 1% e -156 kg (erro padrão de 24) com 10%. Produtividade menor combina com as duas histórias da literatura: o produtor
 segurado plantando em terra mais arriscada e cuidando menos de uma lavoura coberta (Smith e Goodwin,
 1996). Dados municipais não separam as duas.
 

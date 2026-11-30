@@ -129,15 +129,18 @@ in all), and the joint test of no pre-trend is rejected (p < 0.001). The insuran
 municipality's own 2000-2005 trend, the effect on grain area is zero (-0.4%, standard error 8.8%), and so
 is the effect on the value of output (-10%, standard error 14%). The Rambachan and Roth bounds for the
 average of the first three years after adoption include zero even if parallel trends hold exactly (from
--18% to +29%). There is no evidence that the subsidy added grain area beyond an expansion already under
-way.
+-18% to +29%). The answer also depends on how adoption is defined: net of the trend, the effect on area is
++7.7% (standard error 6.9%) when adoption needs 10% of the area insured, but +25% (standard error 8.8%)
+when 1% is enough, and the value of output moves the same way. There is no robust evidence that the
+subsidy added grain area beyond an expansion already under way.
 
 **Soybean yields fell where insurance arrived, and that survives the checks.** Against not-yet-treated
 municipalities, soybean yield is 191 kg per hectare lower after adoption (standard error 52), about 7% of
 the average 2,770 kg. The drop survives letting the pre-adoption trend carry on in a straight line
 (smoothness bounds from -491 to -72 kg for the first three years), though not violations half as large as
-the largest seen before adoption, and against never-treated municipalities alone it is smaller and not
-significant (-71 kg, standard error 62). Lower yields fit both stories the literature tells: insured
+the largest seen before adoption, and against never-treated municipalities alone it is smaller and not significant (-71 kg, standard error
+62). It holds at the other adoption thresholds: -132 kg (standard error 36) at 1% and -156 kg (standard
+error 24) at 10%. Lower yields fit both stories the literature tells: insured
 farmers planting riskier land, and taking less care of a covered crop (Smith and Goodwin, 1996). Municipal
 data cannot tell them apart.
 

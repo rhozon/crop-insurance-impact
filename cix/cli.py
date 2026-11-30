@@ -71,6 +71,10 @@ def step_resilience(data: Path) -> None:
     _r("resilience.R", data)
 
 
+def step_sens(data: Path) -> None:
+    _r("sensitivity.R", data)
+
+
 def step_describe(data: Path) -> None:
     from cix import did
     from cix.export import clean
@@ -106,7 +110,7 @@ def step_export(data: Path) -> None:
 
 def main(argv=None) -> None:
     ap = argparse.ArgumentParser()
-    steps = ["spi", "data", "es", "resilience", "describe", "export"]
+    steps = ["spi", "data", "es", "sens", "resilience", "describe", "export"]
     ap.add_argument("step", choices=steps + ["all"])
     ap.add_argument("--data", type=Path, default=Path("C:/Users/rodri/data/crop-insurance"))
     a = ap.parse_args(argv)

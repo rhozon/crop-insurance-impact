@@ -18,6 +18,7 @@
     est: 'Estimador', ests: {cs_notyet: 'Callaway-Sant\'Anna, controle ainda não tratado', cs_never: 'Callaway-Sant\'Anna, controle nunca tratado', sa: 'Sun-Abraham'},
     e: 'Anos desde a adoção', eff: 'Efeito', effPct: 'Efeito (%)', band: 'Intervalo de 95%',
     cards: ['Efeito médio depois da adoção', 'TWFE ingênuo', 'Teste de tendências prévias (p)', 'Municípios'],
+    thrNote: 'Com os limiares de 1% e 10% só o estimador principal foi rodado (Callaway-Sant\'Anna, controle ainda não tratado).',
     esNote: 'Antes do ano 0 os coeficientes medem se tratados e controles já se afastavam (deveriam ficar perto de zero). Efeitos em log aparecem em %. Erros-padrão por bootstrap agrupado por município (Callaway-Sant\'Anna) ou agrupados por município (Sun-Abraham).',
     bacT: 'Decomposição de Goodman-Bacon do TWFE', bacH: ['Comparação', 'Peso', 'Estimativa'],
     bacTypes: {'Treated vs Untreated': 'Tratados contra nunca tratados', 'Earlier vs Later Treated': 'Tratados antes contra tratados depois', 'Later vs Earlier Treated': 'Tratados depois contra já tratados (proibida)', 'Treated vs Already Treated': 'Tratados contra já tratados (proibida)', 'Later vs Always Treated': 'Contra sempre tratados (proibida)', 'Earlier vs Later': 'Antes contra depois'},
@@ -40,6 +41,7 @@
     est: 'Estimator', ests: {cs_notyet: 'Callaway-Sant\'Anna, not-yet-treated controls', cs_never: 'Callaway-Sant\'Anna, never-treated controls', sa: 'Sun-Abraham'},
     e: 'Years since adoption', eff: 'Effect', effPct: 'Effect (%)', band: '95% interval',
     cards: ['Average effect after adoption', 'Naive TWFE', 'Pre-trend test (p)', 'Municipalities'],
+    thrNote: 'At the 1% and 10% thresholds only the main estimator was run (Callaway-Sant\'Anna, not-yet-treated controls).',
     esNote: 'Before year 0 the coefficients show whether treated and controls were already drifting apart (they should sit near zero). Log outcomes are shown in %. Standard errors by bootstrap clustered by municipality (Callaway-Sant\'Anna) or clustered by municipality (Sun-Abraham).',
     bacT: 'Goodman-Bacon decomposition of TWFE', bacH: ['Comparison', 'Weight', 'Estimate'],
     bacTypes: {'Treated vs Untreated': 'Treated vs never treated', 'Earlier vs Later Treated': 'Earlier vs later treated', 'Later vs Earlier Treated': 'Later vs already treated (forbidden)', 'Treated vs Already Treated': 'Treated vs already treated (forbidden)', 'Later vs Always Treated': 'Against always treated (forbidden)', 'Earlier vs Later': 'Earlier vs later'},
@@ -124,10 +126,15 @@
   function tab2() {
     var outs = Object.keys(T.outs).filter(function (o) { return D.es[o]; });
     root.querySelector('.cix-body').innerHTML = '<div class="cix-ctls">' + sel('e-o', T.outcome, outs.map(function (o) { return [o, T.outs[o]]; }), outs[0]) +
-      sel('e-s', T.est, ['cs_notyet', 'cs_never', 'sa'].map(function (s) { return [s, T.ests[s]]; }), 'cs_notyet') + '</div>' +
-      '<div class="cix-cards" id="e-cards"></div>' + canvas('e-c') + '<p class="cix-note">' + T.esNote + '</p>';
+      sel('e-s', T.est, ['cs_notyet', 'cs_never', 'sa'].map(function (s) { return [s, T.ests[s]]; }), 'cs_notyet') +
+      sel('e-t', T.thr, [['g', T.thrs.g]].concat(D.sens && D.sens.g1 ? [['g1', T.thrs.g1], ['g10', T.thrs.g10]] : []), 'g') + '</div>' +
+      '<div class="cix-cards" id="e-cards"></div>' + canvas('e-c') + '<p class="cix-note">' + T.esNote + ' ' + T.thrNote + '</p>';
     function draw() {
-      var o = $('e-o').value, s = $('e-s').value, R = D.es[o], E = R[s];
+      var o = $('e-o').value, th = $('e-t').value;
+      // other thresholds carry only the main estimator (Callaway-Sant'Anna, not-yet-treated controls)
+      if (th !== 'g') $('e-s').value = 'cs_notyet';
+      $('e-s').disabled = th !== 'g';
+      var s = $('e-s').value, R = th === 'g' ? D.es[o] : D.sens[th][o], E = R[s];
       var es = (E.es || []).slice().sort(function (a, b) { return a.e - b.e; });
       var lab = es.map(function (r) { return r.e; });
       chart('e-c', {type: 'line', data: {labels: lab, datasets: [
@@ -141,7 +148,7 @@
       $('e-cards').innerHTML = card(T.cards[0], showTxt(o, ov.att), ov.se != null ? '± ' + showTxt(o, 1.96 * ov.se).replace('%', ' p.p.') : '') +
         card(T.cards[1], showTxt(o, R.twfe.att)) + card(T.cards[2], E.pretest_p == null ? 'n/a' : (E.pretest_p < 0.001 ? '< ' + fmt(0.001, 3) : fmt(E.pretest_p, 3))) + card(T.cards[3], fmt(R.n));
     }
-    ['e-o', 'e-s'].forEach(function (id) { $(id).addEventListener('change', draw); });
+    ['e-o', 'e-s', 'e-t'].forEach(function (id) { $(id).addEventListener('change', draw); });
     draw();
   }
 
