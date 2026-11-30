@@ -10,7 +10,7 @@ toc: false
 # Crop Insurance Subsidies in Brazil: Farms, Drought and What the Estimators Say
 
 <p style="font-family:'IBM Plex Mono',monospace; font-size:.8rem; letter-spacing:.02em;">
-Impact evaluation · Staggered difference in differences · Callaway-Sant'Anna · Sun-Abraham · Goodman-Bacon · HonestDiD · Drought index (SPI) · Power calculation · DuckDB SQL · R · Python · JavaScript · 40 tests
+Impact evaluation · Staggered difference in differences · Callaway-Sant'Anna · Sun-Abraham · Goodman-Bacon · HonestDiD · Drought index (SPI) · Power calculation · DuckDB SQL · R · Python · JavaScript · 41 tests
 </p>
 :::
 
@@ -205,7 +205,7 @@ pytest -v                                                  # Python, and the pag
 cd R/tests && Rscript -e 'testthat::test_dir(".")'
 ```
 
-The suite has **40 tests** (38 in Python, 2 in R): the insurance reader never returns a
+The suite has **41 tests** (39 in Python, 2 in R): the insurance reader never returns a
 personal field, the panel and adoption cohorts in SQL, the group-time effects against hand computation and
 against the R package, the bias of TWFE on simulated data, the SPI against its definition, the power
 formula against simulation, and the page's calculator against Python. CI runs them on every push.

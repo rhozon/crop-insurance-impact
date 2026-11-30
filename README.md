@@ -49,7 +49,7 @@ intermittent and crop-specific, so a clean treatment date could not be set.
 * **Drought.** Where coverage was under 5%, a drought cuts next season's grain area by 3.7%; with 40% or more
   insured the cut disappears. Drought-year indemnities: R$ 202 per hectare planted in the most insured
   municipalities against R$ 2.70 in the least.
-* **Tests.** 40 (38 in Python, with the page's JavaScript against Python; 2 in R, the group-time estimator
+* **Tests.** 41 (39 in Python, with the page's JavaScript against Python; 2 in R, the group-time estimator
   against the `did` package).
 
 ## Run

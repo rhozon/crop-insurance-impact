@@ -11,7 +11,7 @@ lang: pt-BR
 # Seguro Rural Subvencionado no Brasil: Lavouras, Seca e o que os Estimadores Dizem
 
 <p style="font-family:'IBM Plex Mono',monospace; font-size:.8rem; letter-spacing:.02em;">
-Avaliação de impacto · Diferenças em diferenças escalonadas · Callaway-Sant'Anna · Sun-Abraham · Goodman-Bacon · HonestDiD · Índice de seca (SPI) · Cálculo de poder · SQL no DuckDB · R · Python · JavaScript · 40 testes
+Avaliação de impacto · Diferenças em diferenças escalonadas · Callaway-Sant'Anna · Sun-Abraham · Goodman-Bacon · HonestDiD · Índice de seca (SPI) · Cálculo de poder · SQL no DuckDB · R · Python · JavaScript · 41 testes
 </p>
 :::
 
@@ -207,7 +207,7 @@ pytest -v                                                  # Python, e o JavaScr
 cd R/tests && Rscript -e 'testthat::test_dir(".")'
 ```
 
-São **40 testes** (38 em Python, 2 em R): o leitor do seguro nunca devolve um campo
+São **41 testes** (39 em Python, 2 em R): o leitor do seguro nunca devolve um campo
 pessoal, o painel e as coortes de adoção em SQL, os efeitos por coorte e ano contra conta feita à mão e
 contra o pacote do R, o viés do TWFE em dado simulado, o SPI contra a sua definição, a fórmula de poder
 contra simulação e a calculadora da página contra o Python. O CI roda todos a cada push.
