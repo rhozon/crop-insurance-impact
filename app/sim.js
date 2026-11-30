@@ -139,7 +139,7 @@
           scales: {x: axis(T.e), y: axis(isLog(o) ? T.effPct : T.eff)}}});
       var ov = E.overall || {};
       $('e-cards').innerHTML = card(T.cards[0], showTxt(o, ov.att), ov.se != null ? '± ' + showTxt(o, 1.96 * ov.se).replace('%', ' p.p.') : '') +
-        card(T.cards[1], showTxt(o, R.twfe.att)) + card(T.cards[2], E.pretest_p == null ? 'n/a' : fmt(E.pretest_p, 3)) + card(T.cards[3], fmt(R.n));
+        card(T.cards[1], showTxt(o, R.twfe.att)) + card(T.cards[2], E.pretest_p == null ? 'n/a' : (E.pretest_p < 0.001 ? '< ' + fmt(0.001, 3) : fmt(E.pretest_p, 3))) + card(T.cards[3], fmt(R.n));
     }
     ['e-o', 'e-s'].forEach(function (id) { $(id).addEventListener('change', draw); });
     draw();
