@@ -1,0 +1,174 @@
+---
+title: ""
+pagetitle: "Crop Insurance Subsidies in Brazil: Farms, Drought and What the Estimators Say — Case Study"
+description: "An impact evaluation of Brazil's crop insurance premium subsidy (PSR) on 2,754 grain-producing municipalities, 2000-2024: staggered difference in differences with Callaway-Sant'Anna and Sun-Abraham, the Goodman-Bacon decomposition of the naive estimate, sensitivity bounds for parallel trends, drought from CRU TS rainfall, and a power calculator, on public data with no personal data."
+toc: false
+---
+
+::: {.rh-section}
+<div class="rh-kicker">Case Study __NUM__ · Live, __DATE_EN__</div>
+# Crop Insurance Subsidies in Brazil: Farms, Drought and What the Estimators Say
+
+<p style="font-family:'IBM Plex Mono',monospace; font-size:.8rem; letter-spacing:.02em;">
+Impact evaluation · Staggered difference in differences · Callaway-Sant'Anna · Sun-Abraham · Goodman-Bacon · HonestDiD · Drought index (SPI) · Power calculation · DuckDB SQL · R · Python · JavaScript · __TESTS__ tests
+</p>
+:::
+
+::: {.rh-section}
+## The business question
+
+Since 2006 the federal government pays part of the premium of crop insurance bought by Brazilian
+farmers (Programa de Subvenção ao Prêmio do Seguro Rural, PSR). Insurance can make farmers plant more
+and invest, because a bad year no longer ruins them (Karlan et al., 2014; Cai, 2016; Mobarak and
+Rosenzweig, 2013), or make them take less care of a crop that is covered (Smith and Goodwin, 1996). Which
+one happened in Brazil? Did grain area, output and yields change where the subsidised insurance arrived?
+And when a drought hits, do municipalities with more insurance cut their planting less the next season?
+
+These are the questions a ministry, a development bank or an international agency asks of any programme,
+and they are answered here the way an evaluation should be done today. The insurance reached
+municipalities in different years, which is what makes an evaluation possible, and also what makes the
+textbook regression misleading. The case shows the method on public data; it is not an official
+evaluation of the programme and makes no policy recommendation. The sibling case on
+[grain prices and basis](grain-basis-forecasting.html) covers the same markets from the selling side.
+:::
+
+::: {.rh-section}
+## The data
+
+All public, downloaded by a script with no account:
+
+* **The insurance:** every subsidised policy from 2006 to 2025, from the MAPA open data (SISSER, CC BY):
+  __POLICIES__ policies with municipality, crop, area, insured value, premium, subsidy and the indemnity
+  paid with its main cause (drought, hail, frost, excess rain). The files carry the name and a masked
+  document of each farmer; the reader adds the policies up by municipality, year and crop while
+  downloading, and never writes a line with a person on disk.
+* **The farms:** IBGE's Produção Agrícola Municipal (SIDRA table 1612): area planted and harvested,
+  output, yield and value of soybeans, corn and wheat in every municipality, 2000-2024.
+* **The rain:** CRU TS 4.09 monthly precipitation on a half-degree grid, 1901-2024 (University of East
+  Anglia, Open Government Licence; Harris et al., 2020), turned into a six-month Standardised Precipitation
+  Index (Guttman, 1999) at each municipality's centroid, from IBGE's municipal mesh.
+
+The sample is the __SAMPLE__ municipalities that planted at least 1,000 hectares of grains on average in
+2000-2005, before the programme. A municipality adopts the insurance in the first year in which
+subsidised policies cover 5% or more of its grain area (1% and 10% are shown as alternatives). Coverage
+went up and down with the programme's budget (__COV_PATH__), so the effect measured is that of first
+entering the programme, not of a constant level of coverage.
+:::
+
+::: {.rh-section}
+## Try it
+
+See where and when the insurance arrived; pick an outcome and an estimator and read the event study;
+see which comparisons the naive estimate is made of and how far parallel trends could fail before the
+effect disappears; read how drought and coverage interact; and size your own evaluation with the power
+calculator.
+
+```{=html}
+<link rel="stylesheet" href="../assets/case__NUM__/sim.css?v=1">
+<div id="cix-app" data-src="../assets/case__NUM__/data.json?v=1"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="../assets/case__NUM__/core.js?v=1"></script>
+<script src="../assets/case__NUM__/sim.js?v=1"></script>
+```
+:::
+
+::: {.rh-section}
+## Method, and why this one
+
+**A panel in SQL.** DuckDB joins the insurance totals, the crop statistics and the drought index into a
+municipality-by-year panel, 2000-2024: grain area, output, value, soybean and corn yields, area under
+subsidised policies and its share of the area planted, indemnities by cause, and the February SPI-6,
+which covers the summer crop season from September.
+
+**Why not the usual regression.** With adoption in different years, a regression with municipality and
+year fixed effects (TWFE) averages every two-by-two comparison in the data, including those that use
+municipalities already insured as controls for later ones. When effects grow with time, those
+"forbidden" comparisons pull the estimate down and can even flip its sign (Goodman-Bacon, 2021; de
+Chaisemartin and D'Haultfœuille, 2020). The case runs it anyway, and its Goodman-Bacon decomposition shows
+the weight of each kind of comparison.
+
+**Estimators built for staggered adoption.** Callaway and Sant'Anna (2021) estimate an effect for each
+adoption cohort and year against municipalities never treated, or not yet treated, doubly robust with the
+pre-programme area and soybean share as covariates (Sant'Anna and Zhao, 2020), with bootstrap errors
+clustered by municipality; the cohort effects are averaged by years since adoption. Sun and Abraham
+(2021) give the same event study by regression. The estimator is also written in Python, and a test
+checks that it gives the same group-time effects as the R package.
+
+**Parallel trends, tested and stressed.** The years before adoption show whether insured and control
+municipalities were already drifting apart; a pre-test can miss violations (Roth, 2022), so the
+Rambachan and Roth (2023) bounds show how large a violation after adoption, as a multiple of the largest
+one before, the effect survives.
+
+**Drought and resilience.** A drought year is one with February SPI-6 below -1. The change in grain area
+the next season is regressed on drought, coverage the year before and their product, with municipality
+and state-by-year fixed effects, errors clustered by municipality; a version by coverage band shows the
+shape. Indemnities per hectare in drought years show how much of the loss the insurance paid.
+
+**Designing the next evaluation.** The power calculator gives the minimum detectable effect of a
+difference in differences with m periods before and r after and serial correlation (McKenzie, 2012), the
+first question when a programme is about to be evaluated.
+:::
+
+::: {.rh-section}
+## Result
+
+__RESULT__
+:::
+
+::: {.rh-section}
+## Limits
+
+Adoption was not random: the insurance reached first the municipalities with more grain, credit and
+insurers. The doubly robust estimates, the not-yet-treated controls, the pre-adoption years and the
+sensitivity bounds are there for that, and the page reports what survives them, not more. The crop
+statistics are municipal and annual, not by farm, so a farm-level response is averaged with the farms
+that did not buy insurance. Coverage rose and fell with the budget, and the effect is that of first
+entering the programme. The rainfall grid is half a degree, coarse for small municipalities. The plan
+also covered rural credit (the Banco Central SICOR data) and the state programmes that add to the federal
+subsidy; the open credit service did not answer filtered queries and its bulk files exceed what this case
+downloads, and the state programmes were intermittent and crop-specific, so neither is in this version.
+:::
+
+::: {.rh-section}
+## Applied to your business
+
+For a ministry, a state secretariat, a development bank, a cooperative or a foundation with a programme to
+evaluate, the same steps run on your programme: a panel built from administrative and public data with
+personal data kept out, the estimator that fits how the programme was rolled out, the test of the
+identifying assumption and how far it can fail, effects by group and over time, and the power calculation
+for the next round. It starts with the <a href="../oquant.html#packages">Data &amp; AI Diagnostic</a> and runs
+in your environment.
+:::
+
+::: {.rh-section}
+## Code
+
+```{=html}
+<p>
+<a class="rh-btn" href="https://github.com/rhozon/crop-insurance-impact">github.com/rhozon/crop-insurance-impact</a>
+</p>
+```
+
+With Python 3.11 or later, R 4.4 (did, fixest, bacondecomp, HonestDiD) and Node 18 or later:
+
+```bash
+pip install -e ".[dev,climate]"
+python -I tools/fetch_data.py ~/data/crop-insurance        # public data, no account; PSR aggregated while streaming
+python -m cix.cli all --data ~/data/crop-insurance
+pytest -v                                                  # Python, and the page's JavaScript against it
+cd R/tests && Rscript -e 'testthat::test_dir(".")'
+```
+
+The suite has **__TESTS__ tests** (__TPY__ in Python, __TR__ in R): the insurance reader never returns a
+personal field, the panel and adoption cohorts in SQL, the group-time effects against hand computation and
+against the R package, the bias of TWFE on simulated data, the SPI against its definition, the power
+formula against simulation, and the page's calculator against Python. CI runs them on every push.
+:::
+
+::: {.rh-section}
+## References
+
+Data: MAPA, SISSER, Dados do PSR (CC BY); IBGE, Produção Agrícola Municipal (SIDRA 1612) and municipal mesh (Fonte: IBGE); University of East Anglia Climatic Research Unit, CRU TS 4.09 (Open Government Licence v3.0).
+
+__REFS__
+:::

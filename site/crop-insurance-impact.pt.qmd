@@ -1,0 +1,177 @@
+---
+title: ""
+pagetitle: "Seguro Rural Subvencionado no Brasil: Lavouras, Seca e o que os Estimadores Dizem — Estudo de Caso"
+description: "Uma avaliação de impacto da subvenção ao prêmio do seguro rural (PSR) em 2.754 municípios produtores de grãos, 2000-2024: diferenças em diferenças com adoção escalonada por Callaway-Sant'Anna e Sun-Abraham, a decomposição de Goodman-Bacon da estimativa ingênua, limites de sensibilidade para tendências paralelas, seca pela chuva do CRU TS e uma calculadora de poder, em dados públicos e sem dado pessoal."
+toc: false
+lang: pt-BR
+---
+
+::: {.rh-section}
+<div class="rh-kicker">Estudo de Caso __NUM__ · No ar, __DATE_PT__</div>
+# Seguro Rural Subvencionado no Brasil: Lavouras, Seca e o que os Estimadores Dizem
+
+<p style="font-family:'IBM Plex Mono',monospace; font-size:.8rem; letter-spacing:.02em;">
+Avaliação de impacto · Diferenças em diferenças escalonadas · Callaway-Sant'Anna · Sun-Abraham · Goodman-Bacon · HonestDiD · Índice de seca (SPI) · Cálculo de poder · SQL no DuckDB · R · Python · JavaScript · __TESTS__ testes
+</p>
+:::
+
+::: {.rh-section}
+## A pergunta de negócio
+
+Desde 2006 o governo federal paga parte do prêmio do seguro agrícola contratado pelos produtores
+brasileiros (Programa de Subvenção ao Prêmio do Seguro Rural, PSR). O seguro pode levar o produtor a
+plantar e investir mais, porque um ano ruim deixa de quebrá-lo (Karlan et al., 2014; Cai, 2016; Mobarak e
+Rosenzweig, 2013), ou a cuidar menos de uma lavoura que está coberta (Smith e Goodwin, 1996). O que
+aconteceu no Brasil? A área, a produção e a produtividade de grãos mudaram onde o seguro subvencionado
+chegou? E quando vem uma seca, os municípios com mais seguro cortam menos o plantio na safra seguinte?
+
+São as perguntas que um ministério, um banco de desenvolvimento ou um organismo internacional faz a
+qualquer programa, respondidas aqui do jeito que uma avaliação deve ser feita hoje. O seguro chegou aos
+municípios em anos diferentes, o que torna a avaliação possível e também torna enganosa a regressão de
+livro-texto. O caso mostra o método com dados públicos; não é a avaliação oficial do programa e não faz
+recomendação de política. O caso irmão sobre [preço e basis de grãos](grain-basis-forecasting.html) cobre
+as mesmas praças pelo lado da venda.
+:::
+
+::: {.rh-section}
+## Os dados
+
+Todos públicos, baixados por um script, sem conta:
+
+* **O seguro:** todas as apólices subvencionadas de 2006 a 2025, dos dados abertos do MAPA (SISSER, CC BY):
+  __POLICIES__ apólices com município, cultura, área, valor segurado, prêmio, subvenção e a indenização
+  paga com a causa principal (seca, granizo, geada, chuva excessiva). Os arquivos trazem o nome e um
+  documento mascarado de cada produtor; o leitor soma as apólices por município, ano e cultura durante o
+  download e nunca grava em disco uma linha com uma pessoa.
+* **As lavouras:** a Produção Agrícola Municipal do IBGE (tabela 1612 do SIDRA): área plantada e colhida,
+  produção, produtividade e valor de soja, milho e trigo em todos os municípios, 2000-2024.
+* **A chuva:** a precipitação mensal do CRU TS 4.09 em grade de meio grau, 1901-2024 (Universidade de East
+  Anglia, Open Government Licence; Harris et al., 2020), transformada num Índice Padronizado de
+  Precipitação de seis meses (Guttman, 1999) no centróide de cada município, da malha municipal do IBGE.
+
+A amostra são os __SAMPLE_PT__ municípios que plantaram em média pelo menos 1.000 hectares de grãos em
+2000-2005, antes do programa. Um município adota o seguro no primeiro ano em que as apólices subvencionadas
+cobrem 5% ou mais da sua área de grãos (1% e 10% aparecem como alternativas). A cobertura subiu e desceu
+com o orçamento do programa (__COV_PATH_PT__), então o efeito medido é o de entrar no programa pela
+primeira vez, não o de uma cobertura constante.
+:::
+
+::: {.rh-section}
+## Experimente
+
+Veja onde e quando o seguro chegou; escolha um desfecho e um estimador e leia o estudo de evento; veja de
+quais comparações a estimativa ingênua é feita e quanto as tendências paralelas poderiam falhar antes de o
+efeito sumir; leia como seca e cobertura interagem; e dimensione a sua própria avaliação na calculadora de
+poder.
+
+```{=html}
+<link rel="stylesheet" href="../../assets/case__NUM__/sim.css?v=1">
+<div id="cix-app" data-src="../../assets/case__NUM__/data.json?v=1"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="../../assets/case__NUM__/core.js?v=1"></script>
+<script src="../../assets/case__NUM__/sim.js?v=1"></script>
+```
+:::
+
+::: {.rh-section}
+## Método, e por que este
+
+**Um painel em SQL.** O DuckDB junta os totais do seguro, as estatísticas das lavouras e o índice de seca
+num painel município por ano, 2000-2024: área de grãos, produção, valor, produtividade da soja e do milho,
+área sob apólices subvencionadas e sua parcela da área plantada, indenizações por causa e o SPI-6 de
+fevereiro, que cobre a safra de verão desde setembro.
+
+**Por que não a regressão de sempre.** Com adoção em anos diferentes, uma regressão com efeitos fixos de
+município e de ano (TWFE) faz a média de todas as comparações dois a dois dos dados, inclusive as que usam
+municípios já segurados como controle dos que entram depois. Quando o efeito cresce com o tempo, essas
+comparações "proibidas" puxam a estimativa para baixo e podem até trocar o sinal (Goodman-Bacon, 2021; de
+Chaisemartin e D'Haultfœuille, 2020). O caso roda essa regressão mesmo assim, e a decomposição de
+Goodman-Bacon mostra o peso de cada tipo de comparação.
+
+**Estimadores feitos para adoção escalonada.** Callaway e Sant'Anna (2021) estimam um efeito para cada
+coorte de adoção e ano contra os municípios nunca tratados, ou ainda não tratados, duplamente robusto com
+a área e a parcela de soja anteriores ao programa como covariáveis (Sant'Anna e Zhao, 2020), com erros por
+bootstrap agrupados por município; os efeitos das coortes são somados por anos desde a adoção. Sun e
+Abraham (2021) dão o mesmo estudo de evento por regressão. O estimador também está escrito em Python, e
+um teste confere que ele dá os mesmos efeitos por coorte e ano que o pacote do R.
+
+**Tendências paralelas, testadas e forçadas.** Os anos antes da adoção mostram se municípios segurados e
+controles já se afastavam; um pré-teste pode deixar passar violações (Roth, 2022), então os limites de
+Rambachan e Roth (2023) mostram até que tamanho de violação depois da adoção, como múltiplo da maior vista
+antes, o efeito sobrevive.
+
+**Seca e resiliência.** Um ano de seca é aquele com SPI-6 de fevereiro abaixo de -1. A variação da área de
+grãos na safra seguinte é regredida na seca, na cobertura do ano anterior e no produto das duas, com
+efeitos fixos de município e de estado por ano e erros agrupados por município; uma versão por faixa de
+cobertura mostra o formato. As indenizações por hectare nos anos de seca mostram quanto da perda o seguro
+pagou.
+
+**Desenhando a próxima avaliação.** A calculadora de poder dá o efeito mínimo detectável de uma diferença
+em diferenças com m períodos antes, r depois e correlação serial (McKenzie, 2012), a primeira pergunta
+quando um programa vai ser avaliado.
+:::
+
+::: {.rh-section}
+## Resultado
+
+__RESULT__
+:::
+
+::: {.rh-section}
+## Limites
+
+A adoção não foi aleatória: o seguro chegou primeiro aos municípios com mais grãos, crédito e
+seguradoras. As estimativas duplamente robustas, os controles ainda não tratados, os anos antes da adoção
+e os limites de sensibilidade estão aí por isso, e a página relata o que sobrevive a eles, não mais. As
+estatísticas das lavouras são municipais e anuais, não por estabelecimento, então a resposta de quem
+segurou se mistura com a de quem não segurou. A cobertura subiu e desceu com o orçamento, e o efeito é o
+de entrar no programa pela primeira vez. A grade de chuva é de meio grau, grossa para municípios pequenos.
+O plano cobria também o crédito rural (dados do SICOR do Banco Central) e os programas estaduais que
+complementam a subvenção federal; o serviço aberto de crédito não respondeu a consultas filtradas e os
+arquivos completos passam do que este caso baixa, e os programas estaduais foram intermitentes e por
+cultura, então nenhum dos dois está nesta versão.
+:::
+
+::: {.rh-section}
+## Aplicado ao seu negócio
+
+Para um ministério, uma secretaria estadual, um banco de desenvolvimento, uma cooperativa ou uma fundação
+com um programa a avaliar, os mesmos passos rodam no seu programa: um painel montado com dados
+administrativos e públicos, sem dado pessoal, o estimador que combina com a forma como o programa foi
+implantado, o teste da hipótese de identificação e de quanto ela pode falhar, efeitos por grupo e no
+tempo, e o cálculo de poder para a próxima rodada. Começa pelo <a href="../oquant.html#packages">Diagnóstico de
+Dados &amp; IA</a> e roda no seu ambiente.
+:::
+
+::: {.rh-section}
+## Código
+
+```{=html}
+<p>
+<a class="rh-btn" href="https://github.com/rhozon/crop-insurance-impact">github.com/rhozon/crop-insurance-impact</a>
+</p>
+```
+
+Com Python 3.11 ou mais novo, R 4.4 (did, fixest, bacondecomp, HonestDiD) e Node 18 ou mais novo:
+
+```bash
+pip install -e ".[dev,climate]"
+python -I tools/fetch_data.py ~/data/crop-insurance        # dados públicos, sem conta; PSR agregado durante o download
+python -m cix.cli all --data ~/data/crop-insurance
+pytest -v                                                  # Python, e o JavaScript da página contra ele
+cd R/tests && Rscript -e 'testthat::test_dir(".")'
+```
+
+São **__TESTS__ testes** (__TPY__ em Python, __TR__ em R): o leitor do seguro nunca devolve um campo
+pessoal, o painel e as coortes de adoção em SQL, os efeitos por coorte e ano contra conta feita à mão e
+contra o pacote do R, o viés do TWFE em dado simulado, o SPI contra a sua definição, a fórmula de poder
+contra simulação e a calculadora da página contra o Python. O CI roda todos a cada push.
+:::
+
+::: {.rh-section}
+## Referências
+
+Dados: MAPA, SISSER, Dados do PSR (CC BY); IBGE, Produção Agrícola Municipal (SIDRA 1612) e malha municipal (Fonte: IBGE); University of East Anglia Climatic Research Unit, CRU TS 4.09 (Open Government Licence v3.0).
+
+__REFS__
+:::

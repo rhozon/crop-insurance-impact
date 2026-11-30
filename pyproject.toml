@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crop-insurance-impact"
+version = "0.1.0"
+description = "Impact of Brazil's crop insurance premium subsidy on farm output, rural credit and resilience to drought, with staggered difference-in-differences on public data."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Rodrigo Hermont Ozon" }]
+dependencies = ["numpy>=1.26", "pandas>=2.1", "scipy>=1.11", "duckdb>=1.1", "pyarrow>=14"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+climate = ["xarray>=2024.1", "netCDF4>=1.6"]
+
+[tool.setuptools.packages.find]
+include = ["cix*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
